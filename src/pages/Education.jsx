@@ -1,77 +1,14 @@
-import { useState, useRef } from 'react'
+import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { Mail, MapPin, Send, Zap, Smartphone, TrendingUp, Target, Check, Calendar, Users, Award, Globe, MessageCircle, DollarSign } from 'lucide-react'
+import { Mail, MapPin, Send, Smartphone, TrendingUp, Target, Check, Calendar, Users, Award, Globe, MessageCircle, DollarSign, Bot, ExternalLink } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
-import { sendTrainingApplication } from '../lib/submitForm'
+
+const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfTJ3knX9vsv3eYInjV8d2QZGKJF_-oabf5iVlPSkig-kDDkg/viewform'
 
 const Education = () => {
   const { t } = useLanguage()
   const scrollRef = useRef(null)
   const isInView = useInView(scrollRef, { once: true, amount: 0.1 })
-  const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    email: '',
-    training_name: '',
-    message: '',
-    website: ''
-  })
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [submitted, setSubmitted] = useState(false)
-  const [error, setError] = useState('')
-
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value })
-    setError('')
-  }
-
-  const validateForm = () => {
-    if (!formData.name.trim()) return 'Lütfen adınızı girin'
-    if (!formData.phone.trim()) return 'Lütfen telefon numaranızı girin'
-    if (!formData.email.trim()) return 'Lütfen e-posta adresinizi girin'
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) return 'Geçerli bir e-posta adresi girin'
-    return null
-  }
-
-  const applyForTraining = (title) => {
-    setFormData((prev) => ({ ...prev, training_name: title }))
-    document.getElementById('basvuru-formu')?.scrollIntoView({ behavior: 'smooth' })
-  }
-
-  const handleSubmit = async (e) => {
-    e.preventDefault()
-
-    // Honeypot: botlar bu gizli alanı doldurur, gerçek kullanıcılar doldurmaz
-    if (formData.website) return
-
-    const validationError = validateForm()
-    if (validationError) {
-      setError(validationError)
-      return
-    }
-
-    setIsSubmitting(true)
-
-    try {
-      await sendTrainingApplication({
-        name: formData.name,
-        phone: formData.phone,
-        email: formData.email,
-        message: formData.message,
-        training_name: formData.training_name,
-        reply_to: formData.email
-      })
-
-      setSubmitted(true)
-      setFormData({ name: '', phone: '', email: '', training_name: '', message: '', website: '' })
-      setTimeout(() => setSubmitted(false), 5000)
-    } catch (err) {
-      console.error('E-posta gönderim hatası:', err)
-      setError('Mesaj gönderilemedi. Lütfen digital@batuhanates.com adresine doğrudan yazın.')
-    } finally {
-      setIsSubmitting(false)
-    }
-  }
 
   const trainings = [
     {
@@ -113,6 +50,14 @@ const Education = () => {
       icon: MessageCircle,
       color: 'from-yellow-500/20 to-amber-500/20',
       topics: ['Dijital gazetecilik', 'Çok dilli içerik', 'Diplomasi haberciliği', 'Medya ekosistemi']
+    },
+    {
+      id: 6,
+      title: 'Yapay Zeka Agent B2A Eğitimi',
+      description: 'İşletmelerin yapay zeka ajanlarıyla çalışma biçimini dönüştüren B2A (Business-to-Agent) modeli, agent tasarımı, otomasyon akışları ve uygulamalı senaryolar.',
+      icon: Bot,
+      color: 'from-indigo-500/20 to-violet-500/20',
+      topics: ['B2A iş modeli ve fırsatlar', 'Yapay zeka agent tasarımı', 'Agent tabanlı otomasyon', 'Gerçek vaka ve uygulamalar']
     }
   ]
 
@@ -153,8 +98,9 @@ const Education = () => {
                 <a href="#egitimler" className="btn-primary">
                   Eğitimlere Göz At
                 </a>
-                <a href="#basvuru-formu" className="btn-secondary">
-                  Ücretsiz Ön Görüşme
+                <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary inline-flex items-center gap-2">
+                  Başvuru Formu
+                  <ExternalLink size={16} />
                 </a>
               </div>
             </motion.div>
@@ -279,14 +225,15 @@ const Education = () => {
                         </div>
                       ))}
                     </div>
-                    <button
-                      type="button"
-                      onClick={() => applyForTraining(training.title)}
+                    <a
+                      href={GOOGLE_FORM_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="btn-primary mt-6 inline-flex items-center gap-2"
                     >
                       Başvuru Yap
                       <Send size={16} />
-                    </button>
+                    </a>
                   </div>
                 </div>
               </motion.div>
@@ -309,8 +256,9 @@ const Education = () => {
               bir satıştan <span className="gradient-text">en az $5000 komisyon</span> kazanmaya hazır mısın?
             </h2>
             <div className="flex flex-wrap justify-center gap-4 mt-8">
-              <a href="#basvuru-formu" className="btn-primary">
+              <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center gap-2">
                 Hemen Başvur
+                <ExternalLink size={16} />
               </a>
               <a href="mailto:digital@batuhanates.com" className="btn-secondary">
                 Emin değilim
@@ -333,116 +281,20 @@ const Education = () => {
               <div className="glass-card p-8">
                 <h3 className="text-2xl font-bold mb-2">Başvuru Formu</h3>
                 <p className="text-gray-400 mb-8">
-                  Eğitim ve danışmanlık başvurusu için formu doldurun. En kısa sürede size dönüş yapacağım.
+                  Eğitim ve danışmanlık başvuruları Google Form üzerinden alınmaktadır. Formu yeni sekmede açarak doldurabilirsiniz.
                 </p>
-
-                {submitted ? (
-                  <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    className="text-center py-12"
-                  >
-                    <div className="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <Check className="w-8 h-8 text-green-400" />
-                    </div>
-                    <h4 className="text-xl font-bold mb-2">Mesajınız alındı, en kısa sürede dönüş yapacağım.</h4>
-                    <p className="text-gray-400">En kısa sürede {formData.email || 'e-posta adresinize'} dönüş yapacağım.</p>
-                  </motion.div>
-                ) : (
-                  <form onSubmit={handleSubmit} className="space-y-6">
-                    {error && (
-                      <div className="p-4 bg-red-500/20 border border-red-500/30 rounded-xl text-red-400 text-sm">
-                        {error}
-                      </div>
-                    )}
-                    {/* Honeypot - spam botlarını yakalamak için gizli alan */}
-                    <input
-                      type="text"
-                      name="website"
-                      value={formData.website}
-                      onChange={handleChange}
-                      tabIndex="-1"
-                      autoComplete="off"
-                      aria-hidden="true"
-                      className="hidden"
-                    />
-                    <div>
-                      <label className="block text-sm font-medium mb-2">İsim *</label>
-                      <input
-                        type="text"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                        placeholder="Adınız Soyadınız"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">Telefon *</label>
-                      <input
-                        type="tel"
-                        name="phone"
-                        value={formData.phone}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                        placeholder="+90 5XX XXX XX XX"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">E-posta *</label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                        placeholder="ornek@mail.com"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">Başvurulan Eğitim</label>
-                      <input
-                        type="text"
-                        name="training_name"
-                        value={formData.training_name}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                        placeholder="Başvurmak istediğiniz eğitimi seçin"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">Mesajınız</label>
-                      <textarea
-                        name="message"
-                        value={formData.message}
-                        onChange={handleChange}
-                        rows={4}
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors resize-none"
-                        placeholder="Eğitim veya danışmanlık hakkında detayları yazabilirsiniz..."
-                      />
-                    </div>
-                    <button
-                      type="submit"
-                      disabled={isSubmitting}
-                      className="btn-primary w-full flex items-center justify-center gap-2"
-                    >
-                      {isSubmitting ? (
-                        <>
-                          <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                          Gönderiliyor...
-                        </>
-                      ) : (
-                        <>
-                          <Send size={18} />
-                          Başvuru Yap
-                        </>
-                      )}
-                    </button>
-                  </form>
-                )}
+                <a
+                  href={GOOGLE_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary w-full flex items-center justify-center gap-2"
+                >
+                  Google Formu Aç
+                  <ExternalLink size={18} />
+                </a>
+                <p className="text-sm text-gray-400 mt-4 text-center">
+                  Form yeni sekmede açılır. Sorularınız için digital@batuhanates.com adresine yazabilirsiniz.
+                </p>
               </div>
             </motion.div>
 
@@ -463,18 +315,6 @@ const Education = () => {
                     <a href="mailto:digital@batuhanates.com" className="text-primary hover:underline">
                       digital@batuhanates.com
                     </a>
-                  </div>
-                </div>
-              </div>
-
-              <div className="glass-card p-8">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 bg-primary/20 rounded-xl flex items-center justify-center">
-                    <MapPin size={24} className="text-primary" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold">Konum</h4>
-                    <p className="text-gray-400">Antalya, Türkiye</p>
                   </div>
                 </div>
               </div>
