@@ -1,104 +1,14 @@
-import { useState, useRef } from 'react'
+import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { Mail, MapPin, Send, Zap, Smartphone, TrendingUp, Target, Shield, Check } from 'lucide-react'
+import { Mail, MapPin, Zap, Smartphone, TrendingUp, Target, Shield, ExternalLink } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
-import { sendContactMessage } from '../lib/submitForm'
 
-const subjectOptions = {
-  tr: [
-    { value: '', label: 'Seçiniz' },
-    { value: 'egitim', label: 'Eğitim' },
-    { value: 'danismanlik', label: 'Danışmanlık' },
-    { value: 'proje', label: 'Proje İşbirliği' },
-    { value: 'diger', label: 'Diğer' },
-  ],
-  en: [
-    { value: '', label: 'Select' },
-    { value: 'egitim', label: 'Education' },
-    { value: 'danismanlik', label: 'Consulting' },
-    { value: 'proje', label: 'Project Collaboration' },
-    { value: 'diger', label: 'Other' },
-  ],
-  de: [
-    { value: '', label: 'Auswählen' },
-    { value: 'egitim', label: 'Bildung' },
-    { value: 'danismanlik', label: 'Beratung' },
-    { value: 'proje', label: 'Projektzusammenarbeit' },
-    { value: 'diger', label: 'Andere' },
-  ]
-}
-
-const subjectLabels = {
-  tr: { egitim: 'Eğitim', danismanlik: 'Danışmanlık', proje: 'Proje İşbirliği', diger: 'Diğer' },
-  en: { egitim: 'Education', danismanlik: 'Consulting', proje: 'Project Collaboration', diger: 'Other' },
-  de: { egitim: 'Bildung', danismanlik: 'Beratung', proje: 'Projektzusammenarbeit', diger: 'Andere' }
-}
+const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfTJ3knX9vsv3eYInjV8d2QZGKJF_-oabf5iVlPSkig-kDDkg/viewform'
 
 const Contact = () => {
-  const formRef = useRef(null)
   const scrollRef = useRef(null)
   const isInView = useInView(scrollRef, { once: true, amount: 0.1 })
-  const { t, language } = useLanguage()
-  const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    email: '',
-    subject: '',
-    message: '',
-    website: ''
-  })
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [submitted, setSubmitted] = useState(false)
-  const [error, setError] = useState('')
-
-  const handleChange = (e) => {
-    setFormData({ ...formData, [e.target.name]: e.target.value })
-    setError('')
-  }
-
-  const validateForm = () => {
-    if (!formData.name.trim()) return t('contact.errors.name')
-    if (!formData.phone.trim()) return t('contact.errors.phone')
-    if (!formData.email.trim()) return t('contact.errors.email')
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) return t('contact.errors.emailInvalid')
-    if (!formData.subject) return t('contact.errors.subject')
-    return null
-  }
-
-  const handleSubmit = async (e) => {
-    e.preventDefault()
-
-    // Honeypot: botlar bu gizli alani doldurur, gercek kullanicilar doldurmaz
-    if (formData.website) return
-
-    const validationError = validateForm()
-    if (validationError) {
-      setError(validationError)
-      return
-    }
-
-    setIsSubmitting(true)
-
-    try {
-      await sendContactMessage({
-        name: formData.name,
-        phone: formData.phone,
-        email: formData.email,
-        subject: subjectLabels[language]?.[formData.subject] || formData.subject,
-        message: formData.message,
-        reply_to: formData.email
-      })
-
-      setSubmitted(true)
-      setFormData({ name: '', phone: '', email: '', subject: '', message: '', website: '' })
-      setTimeout(() => setSubmitted(false), 5000)
-    } catch (err) {
-      console.error('E-posta gonderim hatasi:', err)
-      setError(t('contact.errors.sendFailed'))
-    } finally {
-      setIsSubmitting(false)
-    }
-  }
+  const { t } = useLanguage()
 
   const trainingFeatures = [
     { icon: Zap, text: t('contact.feature1') },
@@ -106,8 +16,6 @@ const Contact = () => {
     { icon: Target, text: t('contact.feature3') },
     { icon: TrendingUp, text: t('contact.feature4') },
   ]
-
-  const subjects = subjectOptions[language] || subjectOptions.tr
 
   return (
     <div className="pt-20">
@@ -124,6 +32,7 @@ const Contact = () => {
           >
             <h1 className="text-4xl md:text-6xl font-display font-bold mb-4">
               {t('contact.heroTitle')}
+              <span className="gradient-text">{t('contact.heroTitleSpan')}</span>
             </h1>
             <p className="text-xl text-gray-300 mb-6">{t('contact.heroSubtitle')}</p>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto">{t('contact.summary')}</p>
@@ -131,133 +40,33 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Contact Form Section */}
+      {/* Contact Section */}
       <section className="section-padding" ref={scrollRef}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12">
-            {/* Form */}
+            {/* Application CTA */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.8 }}
             >
               <div className="glass-card p-8">
+                <h3 className="text-2xl font-bold mb-2">{t('contact.googleFormTitle')}</h3>
                 <p className="text-gray-400 mb-8">
                   {t('contact.formDescription')}
                 </p>
-
-                {submitted ? (
-                  <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    className="text-center py-12"
-                  >
-                    <div className="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                      <Check className="w-8 h-8 text-green-400" />
-                    </div>
-                    <h4 className="text-xl font-bold mb-2">{t('contact.formSubmitted')}</h4>
-                    <p className="text-gray-400">{t('contact.formSubmittedDesc')}</p>
-                  </motion.div>
-                ) : (
-                  <form onSubmit={handleSubmit} className="space-y-6">
-                    {error && (
-                      <div className="p-4 bg-red-500/20 border border-red-500/30 rounded-xl text-red-400 text-sm">
-                        {error}
-                      </div>
-                    )}
-                    {/* Honeypot - spam botlarını yakalamak için gizli alan */}
-                    <input
-                      type="text"
-                      name="website"
-                      value={formData.website}
-                      onChange={handleChange}
-                      tabIndex="-1"
-                      autoComplete="off"
-                      aria-hidden="true"
-                      className="hidden"
-                    />
-                    <div className="grid md:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-sm font-medium mb-2">{t('contact.form.name')} *</label>
-                        <input
-                          type="text"
-                          name="name"
-                          value={formData.name}
-                          onChange={handleChange}
-                          required
-                          className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                          placeholder={t('contact.form.namePlaceholder')}
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-medium mb-2">{t('contact.form.phone')} *</label>
-                        <input
-                          type="tel"
-                          name="phone"
-                          value={formData.phone}
-                          onChange={handleChange}
-                          required
-                          className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                          placeholder="+90 5XX XXX XX XX"
-                        />
-                      </div>
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">{t('contact.form.email')} *</label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                        placeholder={t('contact.form.emailPlaceholder')}
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">{t('contact.form.subjectLabel')} *</label>
-                      <select
-                        name="subject"
-                        value={formData.subject}
-                        onChange={handleChange}
-                        required
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors"
-                      >
-                        {subjects.map((opt) => (
-                          <option key={opt.value} value={opt.value}>{opt.label}</option>
-                        ))}
-                      </select>
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium mb-2">{t('contact.form.message')}</label>
-                      <textarea
-                        name="message"
-                        value={formData.message}
-                        onChange={handleChange}
-                        rows="4"
-                        className="w-full px-4 py-3 bg-dark-700 border border-dark-600 rounded-xl focus:border-primary focus:outline-none transition-colors resize-none"
-                        placeholder={t('contact.form.messagePlaceholder')}
-                      />
-                    </div>
-                    <button
-                      type="submit"
-                      disabled={isSubmitting}
-                      className="btn-primary w-full flex items-center justify-center gap-2"
-                    >
-                      {isSubmitting ? (
-                        <>
-                          <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                          {t('contact.sending')}
-                        </>
-                      ) : (
-                        <>
-                          <Send size={18} />
-                          {t('contact.submit')}
-                        </>
-                      )}
-                    </button>
-                  </form>
-                )}
+                <a
+                  href={GOOGLE_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary w-full flex items-center justify-center gap-2"
+                >
+                  {t('contact.googleFormCta')}
+                  <ExternalLink size={18} />
+                </a>
+                <p className="text-sm text-gray-400 mt-4 text-center">
+                  {t('contact.googleFormNote')}
+                </p>
 
                 <div className="mt-8 pt-8 border-t border-dark-600">
                   <p className="text-sm text-gray-400 mb-4">
@@ -315,13 +124,6 @@ const Contact = () => {
                       <div className="font-medium group-hover:text-primary transition-colors">digital@batuhanates.com</div>
                     </div>
                   </a>
-                  <div className="flex items-center gap-4 p-4 bg-dark-700 rounded-xl">
-                    <MapPin className="w-6 h-6 text-primary" />
-                    <div>
-                      <div className="text-sm text-gray-400">{t('contact.locationLabel')}</div>
-                      <div className="font-medium">{t('contact.locationValue')}</div>
-                    </div>
-                  </div>
                 </div>
               </div>
 

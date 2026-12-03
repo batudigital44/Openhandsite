@@ -14,7 +14,7 @@ Site: https://www.batuhanates.com — GitHub: batudigital44/Openhandsite — Hos
 - **Meta:** `src/seo/pageMeta.js` (`SITE_URL`, `OG_IMAGE`, `getPageMeta`, `getHreflang`) + `src/components/Seo.jsx` (react-helmet-async). Sayfa meta'sının **tek kaynağı Helmet** olmalı — `index.html`'e statik `description`/`og:*`/`twitter:*` eklemeyin, aksi halde prerender çıktısında çift etiket oluşur.
 - **404:** `public/404.html` + `public/_redirects`. Catch-all redirect **eklemeyin** (Netlify Forms POST'unu bozar); Netlify eşleşmeyen URL'e 404.html'i 404 statüsüyle sunar.
 - **İçerik:** `src/context/LanguageContext.jsx` TR/EN/DE sözlükleri. Sayfa verileri (portfolyo projeleri, sertifikalar vb.) ilgili `src/pages/*.jsx` içinde; `t('portfolio.<key>.<field>')` ile çevrilir.
-- **Formlar:** İletişim formu FormSubmit ile `digital@batuhanates.com` adresine gider; honeypot alanı `name="website"`. Eğitim sayfasındaki başvuru sayfa içi form değil, `src/pages/Education.jsx` içindeki `GOOGLE_FORM_URL` üzerinden harici Google Form'a yönlendirir.
+- **Formlar:** Sitede sayfa içi form yok. Eğitim ve iletişim sayfalarındaki CTA'lar `src/pages/Education.jsx` ve `src/pages/Contact.jsx` içindeki `GOOGLE_FORM_URL` ile harici Google Form'a yönlendirir.
 
 ## Konvansiyonlar / tuzaklar
 - **Görseller:** Tüm görseller WebP'dir (`src/assets/images/*.webp`); orijinal PNG/JPG'ler silindi. Yeni görsel eklerken WebP üretin (Pillow: `Image.open(f).convert('RGBA').save(out,'WEBP',quality=80,method=6)`). Görsellerde `loading="lazy" decoding="async"` kullanın; sadece hero/banner gibi above-the-fold görseller eager kalsın.

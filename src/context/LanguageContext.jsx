@@ -111,9 +111,12 @@ const translations = {
     },
     // Contact
     contact: {
-      heroTitle: 'Hadi ', heroTitleSpan: 'Formu Doldur',
+      heroTitle: 'Hadi ', heroTitleSpan: 'Başlayalım',
       heroSubtitle: 'Eğitimlere Başlayalım',
       formDescription: 'Aklınızda bir proje mi var? Fikirlerinizi dinlemek ve birlikte anlamlı bir şey yaratmak isterim.',
+      googleFormTitle: 'Başvuru Formu',
+      googleFormCta: 'Google Formu Aç',
+      googleFormNote: 'Form yeni sekmede açılır. Dilerseniz digital@batuhanates.com adresine de yazabilirsiniz.',
       formSubmitted: 'Mesajınız alındı, en kısa sürede dönüş yapacağım.',
       formSubmittedDesc: 'En kısa sürede dönüş yapacağım.',
       formNote: 'Eğitimlerim ve danışmanlıklarım için lütfen ön başvuru formunu doldurunuz.',
@@ -512,9 +515,12 @@ const translations = {
       scrollDown: 'Scroll Down'
     },
     contact: {
-      heroTitle: 'Fill Out ', heroTitleSpan: 'The Form',
+      heroTitle: 'Let\'s ', heroTitleSpan: 'Get Started',
       heroSubtitle: "Let's Start With Training",
       formDescription: 'Do you have a project in mind? I would love to listen to your ideas and create something meaningful together.',
+      googleFormTitle: 'Application Form',
+      googleFormCta: 'Open Google Form',
+      googleFormNote: 'The form opens in a new tab. You can also write to digital@batuhanates.com.',
       formSubmitted: 'Your message has been received. I will get back to you as soon as possible.',
       formSubmittedDesc: 'I will get back to you as soon as possible.',
       formNote: 'Please fill out the pre-application form for my trainings and consultations.',
@@ -912,9 +918,12 @@ const translations = {
       scrollDown: 'Nach unten scrollen'
     },
     contact: {
-      heroTitle: 'Füllen Sie das ', heroTitleSpan: 'Formular aus',
+      heroTitle: 'Legen wir ', heroTitleSpan: 'los',
       heroSubtitle: 'Lassen Sie uns mit der Schulung beginnen',
       formDescription: 'Haben Sie ein Projekt im Sinn? Ich würde gerne Ihre Ideen hören und gemeinsam etwas Bedeutungsvolles schaffen.',
+      googleFormTitle: 'Bewerbungsformular',
+      googleFormCta: 'Google Formular öffnen',
+      googleFormNote: 'Das Formular öffnet sich in einem neuen Tab. Sie können auch an digital@batuhanates.com schreiben.',
       formSubmitted: 'Ihre Nachricht ist eingegangen. Ich melde mich so schnell wie möglich bei Ihnen.',
       formSubmittedDesc: 'Ich werde mich so schnell wie möglich bei Ihnen melden.',
       formNote: 'Bitte füllen Sie das Vorantragsformular für meine Schulungen und Beratungen aus.',
