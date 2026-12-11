@@ -2,70 +2,31 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { Mail, MapPin, Send, Smartphone, TrendingUp, Target, Check, Calendar, Users, Award, Globe, MessageCircle, DollarSign, Bot, ExternalLink } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { educationContent } from '../i18n/content'
 
 const GOOGLE_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfTJ3knX9vsv3eYInjV8d2QZGKJF_-oabf5iVlPSkig-kDDkg/viewform'
 
 const Education = () => {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
+  const c = educationContent[language] || educationContent.tr
   const scrollRef = useRef(null)
   const isInView = useInView(scrollRef, { once: true, amount: 0.1 })
 
-  const trainings = [
-    {
-      id: 1,
-      title: 'Emlak Dijital Pazarlama Atölyesi',
-      description: 'Gayrimenkul sektöründe dijital pazarlama stratejileri, emlak sosyal medya yönetimi, Meta & Google Ads ve CRM entegrasyonu.',
-      icon: Target,
-      color: 'from-orange-500/20 to-red-500/20',
-      topics: ['Emlak sosyal medya stratejisi', 'Gayrimenkul reklamcılığı', 'CRM ve müşteri yönetimi', 'Satış dönüşüm optimizasyonu']
-    },
-    {
-      id: 2,
-      title: 'Growth Marketing (Büyüme) Atölyesi',
-      description: 'Veri odaklı büyüme stratejileri, performans pazarlaması, A/B testleri ve yüksek dönüşümlü kampanya yönetimi.',
-      icon: TrendingUp,
-      color: 'from-green-500/20 to-emerald-500/20',
-      topics: ['Veri analizi ve metrikler', 'Performans pazarlaması', 'A/B test stratejileri', 'Dönüşüm optimizasyonu']
-    },
-    {
-      id: 3,
-      title: 'Medya ve İçerik Üretimi Atölyesi',
-      description: 'Yapay zeka destekli içerik üretimi, video prodüksiyon, mobil içerik stratejileri ve viral içerik formülleri.',
-      icon: Smartphone,
-      color: 'from-blue-500/20 to-cyan-500/20',
-      topics: ['AI ile içerik üretimi', 'Video prodüksiyon', 'Mobil odaklı stratejiler', 'Viral içerik formülleri']
-    },
-    {
-      id: 4,
-      title: 'Uluslararası PR & İletişim',
-      description: 'Global marka yönetimi, kriz iletişimi, uluslararası medya ilişkileri ve IFJ akreditasyon süreçleri.',
-      icon: Globe,
-      color: 'from-purple-500/20 to-pink-500/20',
-      topics: ['Küresel marka stratejisi', 'Kriz iletişimi yönetimi', 'Uluslararası medya ilişkileri', 'Basın ve PR']
-    },
-    {
-      id: 5,
-      title: 'Yeni Nesil Dijital Medya ve Gazetecilik',
-      description: 'Dijital gazetecilik, çok dilli içerik üretimi, diplomasi haberciliği ve uluslararası medya ekosistemi.',
-      icon: MessageCircle,
-      color: 'from-yellow-500/20 to-amber-500/20',
-      topics: ['Dijital gazetecilik', 'Çok dilli içerik', 'Diplomasi haberciliği', 'Medya ekosistemi']
-    },
-    {
-      id: 6,
-      title: 'Yapay Zeka Agent B2A Eğitimi',
-      description: 'İşletmelerin yapay zeka ajanlarıyla çalışma biçimini dönüştüren B2A (Business-to-Agent) modeli, agent tasarımı, otomasyon akışları ve uygulamalı senaryolar.',
-      icon: Bot,
-      color: 'from-indigo-500/20 to-violet-500/20',
-      topics: ['B2A iş modeli ve fırsatlar', 'Yapay zeka agent tasarımı', 'Agent tabanlı otomasyon', 'Gerçek vaka ve uygulamalar']
-    }
+  const trainingMeta = [
+    { id: 1, icon: Target, color: 'from-orange-500/20 to-red-500/20' },
+    { id: 2, icon: TrendingUp, color: 'from-green-500/20 to-emerald-500/20' },
+    { id: 3, icon: Smartphone, color: 'from-blue-500/20 to-cyan-500/20' },
+    { id: 4, icon: Globe, color: 'from-purple-500/20 to-pink-500/20' },
+    { id: 5, icon: MessageCircle, color: 'from-yellow-500/20 to-amber-500/20' },
+    { id: 6, icon: Bot, color: 'from-indigo-500/20 to-violet-500/20' }
   ]
+  const trainings = trainingMeta.map((meta, index) => ({ ...meta, ...(c.trainings[index] || {}) }))
 
   const stats = [
-    { number: '800.000$+', label: 'Dijital Satış Dönüşümü' },
-    { number: '20+', label: 'Stratejik Danışmanlık' },
-    { number: '1M+', label: 'İçerik Etkileşimi' },
-    { number: '5M TL+', label: 'Reklam Yönetimi' }
+    { number: '800.000$+', label: c.stats.sales },
+    { number: '20+', label: c.stats.consulting },
+    { number: '1M+', label: c.stats.engagement },
+    { number: '5M TL+', label: c.stats.ads }
   ]
 
   return (
@@ -84,22 +45,22 @@ const Education = () => {
               transition={{ duration: 0.8 }}
             >
               <span className="inline-block px-4 py-2 bg-primary/20 text-primary text-sm font-medium rounded-full mb-4">
-                Eğitim & Mentörlük
+                {c.badge}
               </span>
               <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">
-                <span className="gradient-text">Dijital Kazançlar</span><br />
-                Akıllı Sistemlerle İnşa Edilir
+                <span className="gradient-text">{c.heroTitle}</span><br />
+                {c.heroTitleHighlight}
               </h1>
               <p className="text-xl text-gray-300 mb-6">
-                Küresel deneyim, veri odaklı yaklaşım. Manuel iş yükünden kurtulun, yapay zeka ve otomasyonun gücüyle markanızı büyütün.
+                {c.heroLead}
               </p>
               <p className="text-lg text-gray-300 mb-8">{t('education.summary')}</p>
               <div className="flex flex-wrap gap-4">
                 <a href="#egitimler" className="btn-primary">
-                  Eğitimlere Göz At
+                  {c.browseTrainings}
                 </a>
                 <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary inline-flex items-center gap-2">
-                  Başvuru Formu
+                  {c.applicationForm}
                   <ExternalLink size={16} />
                 </a>
               </div>
@@ -113,7 +74,7 @@ const Education = () => {
             >
               <div className="text-center mb-6">
                 <span className="text-6xl font-bold gradient-text">837.000$</span>
-                <p className="text-gray-400 mt-2">1 Reklam Stratejisiyle Satış</p>
+                <p className="text-gray-400 mt-2">{c.salesStatLabel}</p>
               </div>
               <div className="grid grid-cols-2 gap-4">
                 {stats.map((stat, i) => (
@@ -137,8 +98,8 @@ const Education = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h2 className="text-sm font-semibold text-primary mb-2">Başarı Hikayeleri</h2>
-            <h3 className="text-3xl font-display font-bold">Sonuçlar Konuşuyor</h3>
+            <h2 className="text-sm font-semibold text-primary mb-2">{c.successTitle}</h2>
+            <h3 className="text-3xl font-display font-bold">{c.successSubtitle}</h3>
           </motion.div>
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -149,8 +110,8 @@ const Education = () => {
               className="glass-card p-6"
             >
               <div className="text-3xl font-bold gradient-text mb-2">800.000$+</div>
-              <h4 className="font-semibold mb-2">Dubai Emlak Firması</h4>
-              <p className="text-gray-400 text-sm">Dijital satış dönüşümü</p>
+              <h4 className="font-semibold mb-2">{c.success1Title}</h4>
+              <p className="text-gray-400 text-sm">{c.success1Desc}</p>
             </motion.div>
 
             <motion.div
@@ -160,8 +121,8 @@ const Education = () => {
               className="glass-card p-6"
             >
               <div className="text-3xl font-bold gradient-text mb-2">21x ROAS</div>
-              <h4 className="font-semibold mb-2">Pink Aksesuar Firması</h4>
-              <p className="text-gray-400 text-sm">27 TL reklam → 583 TL satış</p>
+              <h4 className="font-semibold mb-2">{c.success2Title}</h4>
+              <p className="text-gray-400 text-sm">{c.success2Desc}</p>
             </motion.div>
 
             <motion.div
@@ -171,8 +132,8 @@ const Education = () => {
               className="glass-card p-6"
             >
               <div className="text-3xl font-bold gradient-text mb-2">#3 Instagram</div>
-              <h4 className="font-semibold mb-2">Orange County Otelleri</h4>
-              <p className="text-gray-400 text-sm">Kısıtlı bütçeyle Türkiye lideri</p>
+              <h4 className="font-semibold mb-2">{c.success3Title}</h4>
+              <p className="text-gray-400 text-sm">{c.success3Desc}</p>
             </motion.div>
           </div>
         </div>
@@ -187,9 +148,9 @@ const Education = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-sm font-semibold text-primary mb-2">Eğitim Konuları</h2>
+            <h2 className="text-sm font-semibold text-primary mb-2">{c.topicsTitle}</h2>
             <h3 className="text-3xl md:text-4xl font-display font-bold">
-              Küresel Deneyim, <span className="gradient-text">Veri Odaklı Yaklaşım</span>
+              {c.topicsSubtitle} <span className="gradient-text">{c.topicsSubtitleHighlight}</span>
             </h3>
           </motion.div>
 
@@ -209,14 +170,14 @@ const Education = () => {
                         <training.icon size={28} className="text-primary" />
                       </div>
                       <div>
-                        <span className="text-sm text-primary">Eğitim {String(training.id).padStart(2, '0')}</span>
+                        <span className="text-sm text-primary">{c.trainingLabel} {String(training.id).padStart(2, '0')}</span>
                         <h3 className="text-xl font-bold">{training.title}</h3>
                       </div>
                     </div>
                     <p className="text-gray-300">{training.description}</p>
                   </div>
                   <div className="lg:w-2/3">
-                    <h4 className="text-sm font-semibold text-gray-400 mb-4">Öğrenecekleriniz:</h4>
+                    <h4 className="text-sm font-semibold text-gray-400 mb-4">{c.whatYouLearn}</h4>
                     <div className="grid sm:grid-cols-2 gap-3">
                       {training.topics.map((topic, i) => (
                         <div key={i} className="flex items-center gap-3 bg-dark-800/50 p-3 rounded-lg">
@@ -231,7 +192,7 @@ const Education = () => {
                       rel="noopener noreferrer"
                       className="btn-primary mt-6 inline-flex items-center gap-2"
                     >
-                      Başvuru Yap
+                      {c.apply}
                       <Send size={16} />
                     </a>
                   </div>
@@ -252,16 +213,16 @@ const Education = () => {
           >
             <DollarSign size={48} className="mx-auto mb-6 text-primary" />
             <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">
-              Bir ürünü veya hizmeti pazarlayarak<br />
-              bir satıştan <span className="gradient-text">en az $5000 komisyon</span> kazanmaya hazır mısın?
+              {c.ctaTitle1}<br />
+              <span className="gradient-text">{c.ctaTitle2}</span>
             </h2>
             <div className="flex flex-wrap justify-center gap-4 mt-8">
               <a href={GOOGLE_FORM_URL} target="_blank" rel="noopener noreferrer" className="btn-primary inline-flex items-center gap-2">
-                Hemen Başvur
+                {c.ctaApply}
                 <ExternalLink size={16} />
               </a>
               <a href="mailto:digital@batuhanates.com" className="btn-secondary">
-                Emin değilim
+                {c.ctaUnsure}
               </a>
             </div>
           </motion.div>
@@ -279,9 +240,9 @@ const Education = () => {
               transition={{ duration: 0.8 }}
             >
               <div className="glass-card p-8">
-                <h3 className="text-2xl font-bold mb-2">Başvuru Formu</h3>
+                <h3 className="text-2xl font-bold mb-2">{c.formTitle}</h3>
                 <p className="text-gray-400 mb-8">
-                  Eğitim ve danışmanlık başvuruları Google Form üzerinden alınmaktadır. Formu yeni sekmede açarak doldurabilirsiniz.
+                  {c.formDesc}
                 </p>
                 <a
                   href={GOOGLE_FORM_URL}
@@ -289,11 +250,11 @@ const Education = () => {
                   rel="noopener noreferrer"
                   className="btn-primary w-full flex items-center justify-center gap-2"
                 >
-                  Google Formu Aç
+                  {c.formCta}
                   <ExternalLink size={18} />
                 </a>
                 <p className="text-sm text-gray-400 mt-4 text-center">
-                  Form yeni sekmede açılır. Sorularınız için digital@batuhanates.com adresine yazabilirsiniz.
+                  {c.formNote}
                 </p>
               </div>
             </motion.div>
@@ -311,7 +272,7 @@ const Education = () => {
                     <Mail size={24} className="text-primary" />
                   </div>
                   <div>
-                    <h4 className="font-semibold">E-posta</h4>
+                    <h4 className="font-semibold">{c.emailLabel}</h4>
                     <a href="mailto:digital@batuhanates.com" className="text-primary hover:underline">
                       digital@batuhanates.com
                     </a>
@@ -322,26 +283,26 @@ const Education = () => {
               <div className="glass-card p-8 bg-gradient-to-br from-primary/10 to-secondary/10 border border-primary/30">
                 <div className="flex items-center gap-4 mb-4">
                   <Award size={24} className="text-primary" />
-                  <h4 className="font-semibold">Neden Eğitimlerim?</h4>
+                  <h4 className="font-semibold">{c.whyTitle}</h4>
                 </div>
                 <ul className="space-y-2 text-gray-300">
                   <li className="flex items-center gap-2">
-                    <span className="text-primary">✓</span> 10+ yıllık sektör deneyimi
+                    <span className="text-primary">✓</span> {c.why1}
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-primary">✓</span> Uluslararası akreditasyon
+                    <span className="text-primary">✓</span> {c.why2}
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-primary">✓</span> Uygulamalı ve güncel içerik
+                    <span className="text-primary">✓</span> {c.why3}
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-primary">✓</span> Kişiye özel mentörlük
+                    <span className="text-primary">✓</span> {c.why4}
                   </li>
                 </ul>
               </div>
 
               <div className="glass-card p-8">
-                <h4 className="font-semibold mb-4">Sosyal Medya</h4>
+                <h4 className="font-semibold mb-4">{c.socialTitle}</h4>
                 <div className="flex gap-4">
                   <a 
                     href="https://www.instagram.com/batu.digital/" 
@@ -421,18 +382,12 @@ const Education = () => {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h2 className="text-sm font-semibold text-primary mb-2">SSS</h2>
-            <h3 className="text-3xl font-display font-bold">Sıkça Sorulan Sorular</h3>
+            <h2 className="text-sm font-semibold text-primary mb-2">{c.faqTitle}</h2>
+            <h3 className="text-3xl font-display font-bold">{c.faqSubtitle}</h3>
           </motion.div>
 
           <div className="space-y-4">
-            {[
-              'Atölyelerde sadece teorik bilgi mi anlatılıyor?',
-              'Eğitimler hangi sektörler için uygun?',
-              'Sosyal medya yönetiminde bütçe kısıtlıysa ne öğrenebilirim?',
-              'Yapay Zeka (AI) ve yeni nesil araçlar müfredata dahil mi?',
-              'Teknik bilgi seviyem düşük olsa da atölyelere katılabilir miyim?'
-            ].map((question, i) => (
+            {c.faq.map((question, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, y: 20 }}

@@ -14,6 +14,7 @@ Site: https://www.batuhanates.com — GitHub: batudigital44/Openhandsite — Hos
 - **Meta:** `src/seo/pageMeta.js` (`SITE_URL`, `OG_IMAGE`, `getPageMeta`, `getHreflang`) + `src/components/Seo.jsx` (react-helmet-async). Sayfa meta'sının **tek kaynağı Helmet** olmalı — `index.html`'e statik `description`/`og:*`/`twitter:*` eklemeyin, aksi halde prerender çıktısında çift etiket oluşur.
 - **404:** `public/404.html` + `public/_redirects`. Catch-all redirect **eklemeyin** (Netlify Forms POST'unu bozar); Netlify eşleşmeyen URL'e 404.html'i 404 statüsüyle sunar.
 - **İçerik:** `src/context/LanguageContext.jsx` TR/EN/DE sözlükleri. Sayfa verileri (portfolyo projeleri, sertifikalar vb.) ilgili `src/pages/*.jsx` içinde; `t('portfolio.<key>.<field>')` ile çevrilir.
+- **Sayfa içeriği çevirileri:** Eğitim kartları, basın kategori etiketleri, portfolyo bölüm başlıkları ve "Neden Batuhan Ateş?" içeriği `src/i18n/content.js` içinde TR/EN/DE olarak tutulur (`educationContent`, `pressCategoryLabels`, `pressPlatforms`, `portfolioLabels`, `aboutWhy`). Yeni eğitim eklerken üç dildeki `educationContent.<lang>.trainings` dizisine aynı sırada ekleyin; ikon/renk `Education.jsx` içindeki `trainingMeta`'da tanımlıdır.
 - **Formlar:** Sitede sayfa içi form yok. Eğitim ve iletişim sayfalarındaki CTA'lar `src/pages/Education.jsx` ve `src/pages/Contact.jsx` içindeki `GOOGLE_FORM_URL` ile harici Google Form'a yönlendirir.
 
 ## Konvansiyonlar / tuzaklar
@@ -23,7 +24,7 @@ Site: https://www.batuhanates.com — GitHub: batudigital44/Openhandsite — Hos
 - **Kontrast:** `text-gray-500` küçük metinde AA'yı geçmez; kullanmayın.
 - Kullanıcı isteği: framework/tasarım değişmeyecek; mevcut bileşenler ve stil sınıfları kullanılacak.
 - **Portfolyo filtresi:** Proje kartındaki rozet, filtrenin kategori etiketini (`labelOf(item.type)`) gösterir — serbest bir `tag` değil. Yeni proje eklerken `type` alanını `FILTERS.<lang>.options` anahtarlarından biriyle (`all`/`tourism`/`realestate`/`tech`/`pr`/`digital`/`ecommerce`) verin; rozet ile filtre böylece birebir tutarlı kalır.
-- **Medya & Basın:** `Press.jsx` içindeki haberler `category` alanına göre filtre çipleriyle süzülür (`categories` + `activeCategory`). Yeni haber eklerken `category` değerini `categories` dizisindeki değerlerden biriyle verin.
+- **Medya & Basın:** `Press.jsx` içindeki haberler `category` alanına göre filtre çipleriyle süzülür. `category` değeri Türkçe kanonik etikettir; `categoryKeys` bunu `pressCategoryLabels` anahtarına çevirir. Yeni kategori eklerken `categoryKeys` ve üç dildeki `pressCategoryLabels` kayıtlarını birlikte güncelleyin.
 - **Çok kelimeli başlıklarda `split(' ')` tuzağı:** `Press.jsx` başlığı `t('press.title').split(' ')[1]` ile kesildiğinde "Medya & Basın" → "Basın" kelimesi düşüyordu. İki+ kelimeli başlıklarda `slice(1).join(' ')` kullanın.
 
 ## Deploy / git

@@ -71,7 +71,7 @@ const Footer = () => {
             <div className="space-y-3 text-gray-400">
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="mt-1 text-primary" />
-                <span>Antalya, Türkiye</span>
+                <span>{language === 'de' ? 'Antalya, Türkei' : 'Antalya, Türkiye'}</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail size={18} className="text-primary" />

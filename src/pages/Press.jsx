@@ -2,11 +2,14 @@ import { motion, useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
 import { ExternalLink, Newspaper, TrendingUp, Globe } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
+import { pressCategoryLabels, pressPlatforms } from '../i18n/content'
 import pressBanner from '../assets/images/portfolio-banner.webp'
 
 const Press = () => {
-  const { t } = useLanguage()
-  const [activeCategory, setActiveCategory] = useState('Tümü')
+  const { t, language } = useLanguage()
+  const categoryLabels = pressCategoryLabels[language] || pressCategoryLabels.tr
+  const platforms = pressPlatforms[language] || pressPlatforms.tr
+  const [activeCategory, setActiveCategory] = useState('all')
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, amount: 0.1 })
 
@@ -246,8 +249,15 @@ const Press = () => {
 ,
   ]
 
-  const categories = ['Tümü', 'Kariyer & Freelance', 'Uluslararası & Diplomasi', 'Turizm & Yatırım', 'Gayrimenkul & Yatırım']
-  const filteredArticles = activeCategory === 'Tümü' ? pressArticles : pressArticles.filter((a) => a.category === activeCategory)
+  const categoryKeys = {
+    'Kariyer & Freelance': 'career',
+    'Uluslararası & Diplomasi': 'international',
+    'Turizm & Yatırım': 'tourism',
+    'Gayrimenkul & Yatırım': 'realestate'
+  }
+  const categoryKeyOf = (category) => categoryKeys[category] || 'all'
+  const categories = ['all', 'career', 'international', 'tourism', 'realestate']
+  const filteredArticles = activeCategory === 'all' ? pressArticles : pressArticles.filter((a) => categoryKeyOf(a.category) === activeCategory)
 
   return (
     <div className="pt-20">
@@ -314,7 +324,7 @@ const Press = () => {
                     : 'px-4 py-2 rounded-full text-sm font-semibold bg-white/5 text-gray-300 hover:bg-white/10 transition-colors'
                 }
               >
-                {c}
+                {categoryLabels[c]}
               </button>
             ))}
           </div>
@@ -333,7 +343,7 @@ const Press = () => {
               >
                 <div className="flex items-center gap-2 mb-4">
                   <span className="px-3 py-1 bg-primary/20 text-primary text-sm rounded-full">
-                    {article.category}
+                    {categoryLabels[categoryKeyOf(article.category)]}
                   </span>
                   <span className="text-gray-400 text-sm">{article.source}</span>
                 </div>
@@ -386,7 +396,7 @@ const Press = () => {
               </div>
               <div>
                 <h4 className="font-bold mb-1">Substack</h4>
-                <p className="text-gray-400 text-sm">Kişisel bülten ve analizler</p>
+                <p className="text-gray-400 text-sm">{platforms.substack}</p>
               </div>
             </motion.a>
             
@@ -404,7 +414,7 @@ const Press = () => {
               </div>
               <div>
                 <h4 className="font-bold mb-1">Medium</h4>
-                <p className="text-gray-400 text-sm">Teknik makaleler ve düşünceler</p>
+                <p className="text-gray-400 text-sm">{platforms.medium}</p>
               </div>
             </motion.a>
 
@@ -422,7 +432,7 @@ const Press = () => {
               </div>
               <div>
                 <h4 className="font-bold mb-1">Basın Antalya</h4>
-                <p className="text-gray-400 text-sm">Yerel medya ve haberler</p>
+                <p className="text-gray-400 text-sm">{platforms.basin}</p>
               </div>
             </motion.a>
           </div>

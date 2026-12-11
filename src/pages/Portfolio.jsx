@@ -1,5 +1,6 @@
 import { motion, useInView } from 'framer-motion'
 import { useLanguage } from '../context/LanguageContext'
+import { portfolioLabels } from '../i18n/content'
 import { useRef, useState } from 'react'
 import { Target, Users, TrendingUp, Award, Award as Certificate, ExternalLink, Globe, MapPin, Building, MessageSquare } from 'lucide-react'
 import portfolioBanner from '../assets/images/portfolio-banner.webp'
@@ -18,6 +19,7 @@ import orangeCountyKemer from '../assets/images/orange-county-kemer.webp'
 
 const Portfolio = () => {
   const { t, language } = useLanguage()
+  const labels = portfolioLabels[language] || portfolioLabels.tr
   const [sector, setSector] = useState('all')
   const [showAllCerts, setShowAllCerts] = useState(false)
   const ref = useRef(null)
@@ -524,9 +526,9 @@ const Portfolio = () => {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-4xl md:text-6xl font-display font-bold mb-4">
-              Başarı <span className="gradient-text">Hikayeleri</span>
+              {labels.heroTitle} <span className="gradient-text">{labels.heroTitleHighlight}</span>
             </h1>
-            <p className="text-xl text-gray-300 mb-6">Portfolyo</p>
+            <p className="text-xl text-gray-300 mb-6">{labels.subtitle}</p>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto mb-8">{t('portfolio.summary')}</p>
             <img decoding="async" src={portfolioBanner} alt="Batuhan Ateş kreatif portfolyo" className="mx-auto max-w-md mt-8" />
           </motion.div>
@@ -538,14 +540,14 @@ const Portfolio = () => {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { icon: Target, number: '800K$+', label: 'Satış Dönüşümü', sublabel: 'Dubai Gayrimenkul' },
-              { icon: TrendingUp, number: '160x', label: 'ROAS Ortalaması', sublabel: 'Performans Kampanyaları' },
-              { icon: Users, number: '25+', label: 'Marka & Kurum', sublabel: 'Uluslararası Projeler' },
-              { icon: Award, number: '1M+', label: 'İçerik Etkileşimi', sublabel: 'Organik Erişim' },
-              { icon: Award, number: '130+', label: 'Ülke Ağı', sublabel: 'IFJ Akreditasyonu' },
-              { icon: Target, number: '95%', label: 'Başarı Oranı', sublabel: 'Tamamlanan Projeler' },
-              { icon: TrendingUp, number: '14 gün', label: 'Hızlı Sonuç', sublabel: 'En Hızlı Dönüşüm' },
-              { icon: Award, number: '40+', label: 'Sertifika', sublabel: 'Profesyonel Eğitim' },
+              { icon: Target, number: '800K$+', label: labels.kpi.sales, sublabel: labels.kpi.salesSub },
+              { icon: TrendingUp, number: '160x', label: labels.kpi.roas, sublabel: labels.kpi.roasSub },
+              { icon: Users, number: '25+', label: labels.kpi.brands, sublabel: labels.kpi.brandsSub },
+              { icon: Award, number: '1M+', label: labels.kpi.engagement, sublabel: labels.kpi.engagementSub },
+              { icon: Award, number: '130+', label: labels.kpi.countries, sublabel: labels.kpi.countriesSub },
+              { icon: Target, number: '95%', label: labels.kpi.successRate, sublabel: labels.kpi.successRateSub },
+              { icon: TrendingUp, number: language === 'de' ? '14 Tage' : language === 'en' ? '14 days' : '14 gün', label: labels.kpi.fast, sublabel: labels.kpi.fastSub },
+              { icon: Award, number: '40+', label: labels.kpi.certificates, sublabel: labels.kpi.certificatesSub },
             ].map((stat, index) => (
               <motion.div
                 key={index}
@@ -671,9 +673,9 @@ const Portfolio = () => {
             className="text-center mb-12"
           >
             <h2 className="text-3xl font-display font-bold mb-4">
-              Yönettiğim <span className="gradient-text">Firmalar</span>
+              {labels.companiesTitle} <span className="gradient-text">{labels.companiesHighlight}</span>
             </h2>
-            <p className="text-gray-400">Kurucu veya yönetici olarak bulunduğum firmalar ve markalar</p>
+            <p className="text-gray-400">{labels.companiesDesc}</p>
           </motion.div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {partners.map((partner, index) => (
@@ -714,9 +716,9 @@ const Portfolio = () => {
             className="text-center mb-12"
           >
             <h2 className="text-3xl font-display font-bold mb-4">
-              Ödüller ve <span className="gradient-text">KPI Başarıları</span>
+              {labels.awardsTitle} <span className="gradient-text">{labels.awardsHighlight}</span>
             </h2>
-            <p className="text-gray-400">Ölçülebilir sonuçlar ve uluslararası başarılar</p>
+            <p className="text-gray-400">{labels.awardsDesc}</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {awards.map((award, index) => (
@@ -801,9 +803,9 @@ const Portfolio = () => {
             className="text-center mb-12"
           >
             <h2 className="text-3xl font-display font-bold mb-4">
-              Dernek Üyelikleri ve <span className="gradient-text">Profesyonel Ağlar</span>
+              {labels.associationsTitle} <span className="gradient-text">{labels.associationsHighlight}</span>
             </h2>
-            <p className="text-gray-400">Uluslararası nitelikteki profesyonel üyeliklerim ve ağlarım</p>
+            <p className="text-gray-400">{labels.associationsDesc}</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {associations.map((assoc, index) => (
@@ -844,9 +846,9 @@ const Portfolio = () => {
             className="text-center mb-12"
           >
             <h2 className="text-3xl font-display font-bold mb-4">
-              Konferanslar ve <span className="gradient-text">Etkinlikler</span>
+              {labels.conferencesTitle} <span className="gradient-text">{labels.conferencesHighlight}</span>
             </h2>
-            <p className="text-gray-400">Katıldığım uluslararası ve yerel etkinlikler</p>
+            <p className="text-gray-400">{labels.conferencesDesc}</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {conferences.map((conf, index) => (
@@ -886,9 +888,9 @@ const Portfolio = () => {
             className="text-center mb-12"
           >
             <h2 className="text-3xl font-display font-bold mb-4">
-              LinkedIn <span className="gradient-text">Tavsiyeleri</span>
+              {labels.recommendationsTitle} <span className="gradient-text">{labels.recommendationsHighlight}</span>
             </h2>
-            <p className="text-gray-400">İş dünyasından ve akademik çevrelerden aldığım LinkedIn tavsiyeleri</p>
+            <p className="text-gray-400">{labels.recommendationsDesc}</p>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {linkedinRecommendations.map((rec, index) => (
