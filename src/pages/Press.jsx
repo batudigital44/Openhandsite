@@ -12,6 +12,14 @@ const Press = () => {
 
   const pressArticles = [
     {
+      title: 'Kimin Haklı Olduğu mu Önemli, Gezegenin Kurtulması mı?',
+      source: 'Basın Antalya',
+      date: '2026',
+      excerpt: 'Antalya\'da düzenlenen COP31, 2009 Kopenhag\'dan sonra ortak sonuç bildirgesi çıkaramayan ilk ve tarihin en uzun süren iklim zirvesi olarak kapandı. Batuhan Ateş, zirveyi kilitleyen aktörleri ve herkesin kendi hesabını korurken nasıl kaybettiğini değerlendiriyor.',
+      url: 'https://www.basinantalya.com/kimin-hakli-oldugu-mu-onemli-gezegenin-kurtulmasi-mi',
+      category: 'Uluslararası & Diplomasi'
+    },
+    {
       title: 'COP31 Liderler Zirvesi Antalya\'da: Hedefler, Çağrılar ve Eleştiriler',
       source: 'Basın Antalya',
       date: '2026',
@@ -30,7 +38,7 @@ const Press = () => {
     {
       title: 'Schengen\'de Türkiye\'ye Özel Kapı Diplomasisi',
       source: 'Turizm Aktüel',
-      date: '2025',
+      date: '2026',
       excerpt: 'Avrupa havalimanlarında Türk yolcular için ayrı bir şerit önerisi ve diplomasi trafiği.',
       url: 'https://www.turizmaktuel.com/haber/schengen-de-turkiye-ye-ozel-kapi-diplomasisi',
       category: 'Uluslararası & Diplomasi'
@@ -46,7 +54,7 @@ const Press = () => {
     {
       title: 'Türk Yolcular Neden "Other" Kuyruğunda? Avrupa\'ya Yeni Çağrı',
       source: 'Antalya Hurriyet',
-      date: '2025',
+      date: '2026',
       excerpt: 'Avrupa havalimanlarındaki ayrımcı uygulamalar ve Türk vatandaşları için yeni diplomatik girişimler.',
       url: 'https://www.antalyahurses.com/turk-yolcular-neden-other-kuyrugunda-avrupaya-yeni-cagri/553574',
       category: 'Uluslararası & Diplomasi'
@@ -54,7 +62,7 @@ const Press = () => {
     {
       title: 'Schengen Değilse Türkiye\'ye Özel Kapı Diplomasisi',
       source: 'Basın Antalya',
-      date: '2025',
+      date: '2026',
       excerpt: 'Türkiye\'nin AB ile ilişkilerinde yeni bir diplomasi stratejisi önerisi.',
       url: 'https://www.basinantalya.com/schengen-degilse-turkiyeye-ozel-kapi-diplomasisi',
       category: 'Uluslararası & Diplomasi'
@@ -62,7 +70,7 @@ const Press = () => {
     {
       title: 'Schengen Değil, En Olası Çözüm: Türk Yolcular İçin Ayrı Şerit',
       source: 'Antalya Haber 7',
-      date: '2025',
+      date: '2026',
       excerpt: 'Türk vatandaşları için Avrupa\'da özel muamele ve kapı diplomasisi önerileri.',
       url: 'https://antalyahaber7.com/haber/schengen-degil-en-olasi-cozum-onerisiturk-yolcular-icin-ayri-serit-onerisi-21808',
       category: 'Uluslararası & Diplomasi'
@@ -70,7 +78,7 @@ const Press = () => {
     {
       title: 'Schengen Değilse Türkiye\'ye Özel Kapı Diplomasisi',
       source: 'Turizm İnsesi',
-      date: '2025',
+      date: '2026',
       excerpt: 'Türkiye-AB ilişkilerinde yeni dönem ve diplomatik çözüm önerileri.',
       url: 'https://www.turizminsesi.com/haber/schengen-degilse-turkiyeye-ozel-kapi-diplomasisi-32966.htm',
       category: 'Uluslararası & Diplomasi'
@@ -78,7 +86,7 @@ const Press = () => {
     {
       title: 'Ekstra İş Yapıyorum Diyenler Dikkat!',
       source: 'Ajans Bir',
-      date: '2025',
+      date: '2024',
       excerpt: 'Freelancer olarak çalışanların ve ek iş yapanların dikkat etmesi gereken önemli noktalar hakkında uzman görüşleri.',
       url: 'https://ajansbir.com/freelancer-is-yapiyorum-diyenler-dikkat/53128/',
       category: 'Kariyer & Freelance'
@@ -86,7 +94,7 @@ const Press = () => {
     {
       title: 'Ekstra İş Yapıyorum Diyenler Dikkat!',
       source: 'Okur Medya',
-      date: '2025',
+      date: '2024',
       excerpt: 'Dijital dünyada ek gelir elde etmek isteyenler için kritik tavsiyeler ve uyarılar.',
       url: 'https://www.okurmedya.com/ekstra-is-yapiyorum-diyenler-dikkat-2364-haberi',
       category: 'Kariyer & Freelance'
@@ -94,7 +102,7 @@ const Press = () => {
     {
       title: 'Ekstra İş Yapıyorum Diyenler Dikkat!',
       source: 'Adalya Medya',
-      date: '2025',
+      date: '2024',
       excerpt: 'Bağımsız çalışma ve freelance kariyer hakkında önemli bilgiler.',
       url: 'https://www.adalyamedya.com/haber/ekstra-is-yapiyorum-diyenler-dikkat-5789',
       category: 'Kariyer & Freelance'
@@ -102,7 +110,7 @@ const Press = () => {
     {
       title: 'Ekstra İş Yapıyorum Diyenler Dikkat!',
       source: 'Tüm 1 Haber',
-      date: '2025',
+      date: '2024',
       excerpt: 'Modern iş dünyasında ek gelir kaynakları ve dikkat edilmesi gerekenler.',
       url: 'https://tum1haber.com/haber/ekstra_is_yapiyorum_diyenler_dikkat-201529.html',
       category: 'Kariyer & Freelance'
@@ -110,7 +118,7 @@ const Press = () => {
     {
       title: 'Ekstra İş Yapıyorum Diyenler Dikkat!',
       source: 'Analiz Gazetesi',
-      date: '2025',
+      date: '2024',
       excerpt: 'Dijital pazarlama ve freelance çalışma konusunda uzman değerlendirmeleri.',
       url: 'https://www.analizgazetesi.com.tr/haber/ekstra-is-yapiyorum-diyenler-dikkat-7237/',
       category: 'Kariyer & Freelance'
@@ -118,7 +126,7 @@ const Press = () => {
     {
       title: 'The Future Is Being Built Here: Dubai 2040',
       source: 'Gayrimenkul Haber',
-      date: '2025',
+      date: '2026',
       excerpt: 'Dubai 2040: Bir devletin dönüşüm manifestosu ve geleceğin inşası hakkında detaylı analiz.',
       url: 'https://www.gayrimenkulhaber.com/sektorden-gelismeler/%EF%BF%BCgelecek-burada-insa-ediliyor-dubai-2040-bir-devletin-donusum-manifestosu/',
       category: 'Uluslararası & Diplomasi'
@@ -126,7 +134,7 @@ const Press = () => {
     {
       title: 'The Future Is Being Built Here: Dubai 2040',
       source: 'Batuhan Ateş - Substack',
-      date: '2025',
+      date: '2026',
       excerpt: 'Dubai\'nin gelecek vizyonu ve küresel şehirleşme trendleri üzerine kapsamlı bir değerlendirme.',
       url: 'https://batuhanates.substack.com/p/he-future-is-being-built-here-dubai?r=76bxlr',
       category: 'Uluslararası & Diplomasi'
@@ -134,7 +142,7 @@ const Press = () => {
     {
       title: 'The Future Is Being Built Here: Dubai 2040',
       source: 'Medium',
-      date: '2025',
+      date: '2026',
       excerpt: 'Devlet dönüşümü ve gelecek inşası üzerine bir manifestonun analizi.',
       url: 'https://medium.com/@hanates4444/the-future-is-being-built-here-dubai-2040-as-a-state-transformation-manifesto-728da4d6a525',
       category: 'Uluslararası & Diplomasi'
@@ -142,7 +150,7 @@ const Press = () => {
     {
       title: 'Dubai 2040: Gelecek Burada İnşa Ediliyor',
       source: 'Gayrimenkul Gündemi',
-      date: '2025',
+      date: '2026',
       excerpt: 'Dubai\'nin 2040 vizyonu: Bir devletin dönüşüm manifestosu ve gelecek şehirleşme.',
       url: 'https://www.gayrimenkulgundemi.com/gelecek-burada-insa-ediliyor-dubai-2040-bir-devletin-donusum-manifestosu',
       category: 'Uluslararası & Diplomasi'
