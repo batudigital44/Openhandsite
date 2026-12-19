@@ -28,13 +28,13 @@ const translations = {
       title: 'Beni Tanıyın',
       subtitle: 'Dijitalin sınırı yok,',
       subtitleHighlight: 'benim çalışma alanım da',
-      description1: "Dijital pazarlama ve yapay zekâ pazarlama uzmanı, uluslararası medya danışmanı ve gazeteciyim. Kırgızistan, Almanya, İsveç, BAE ve Türkiye'de turizm, teknoloji ve medya markalarıyla çalıştım. Dubai gayrimenkul projesinde 14 günde 800.000$+ satış dönüşümü sağladım.",
-      description2: "PMA Partner'da turizm teknolojileri ve pazarlama otomasyonu alanında dijital dönüşüm projelerini yönetiyorum. Münih merkezli bir TravelTech şirketinin İstanbul ve Stockholm ekipleriyle birlikte uluslararası projelerde çalışıyorum.",
+      description1: "Gazetecilik ve medya geçmişimi dijital pazarlama, pazarlama teknolojileri ve yapay zekâ otomasyonu alanlarıyla birleştiriyorum.",
+      description2: "Turizm, teknoloji ve medya sektörlerinde Türkiye ve farklı uluslararası pazarlardaki projelerde görev aldım. Performans pazarlaması, CRM ve otomasyon, SEO, dijital iletişim ve yapay zekâ destekli iş akışları üzerine çalışıyorum.",
       stats: {
-        brands: 'Marka ve kurum yönetimi',
-        international: 'Uluslararası işbirliği',
+        brands: 'Çalışılan marka ve kurum',
+        international: 'Uluslararası iş birliği',
         success: 'Çalışma dili',
-        engagement: 'Toplam içerik görüntülenmesi'
+        engagement: 'İçerik görüntülenmesi'
       },
       cta: 'Hakkımda Sayfası'
     },
@@ -47,27 +47,27 @@ const translations = {
       items: {
         martech: {
           title: 'Pazarlama Teknolojileri (MarTech) & Otomasyon',
-          desc: 'HubSpot ve Mautic ile omnichannel otomasyon kurulumları, Zapier ile sistem entegrasyonları ve CRM tabanlı satış hunisi (Sales Funnel) optimizasyonu.'
+          desc: 'HubSpot, Mautic ve otomasyon araçlarıyla CRM, lead takibi ve pazarlama süreçlerinin daha verimli çalışmasına yardımcı oluyorum.'
         },
         webdev: {
           title: 'Web Geliştirme & Teknik SEO',
-          desc: 'HTML/CSS tabanlı web geliştirme, WordPress yönetimi ve arama motoru görünürlüğünü artıran teknik/içerik odaklı SEO stratejileri.'
+          desc: 'WordPress, web teknolojileri ve teknik SEO çalışmalarıyla web sitelerinin arama görünürlüğünü ve dijital altyapısını geliştirmeye yönelik çalışmalar yürütüyorum.'
         },
         ai: {
           title: 'Üretken Yapay Zeka (Generative AI)',
-          desc: 'İleri düzey Prompt Mühendisliği, yapay zeka destekli içerik/tasarım iş akışları ve AI otomasyonları ile operasyonel verimlilik artışı.'
+          desc: 'Claude API ve üretken yapay zekâ araçlarıyla içerik, analiz ve pazarlama süreçlerine yönelik iş akışları tasarlıyorum.'
         },
         performance: {
           title: 'Performans Pazarlaması',
-          desc: 'Meta, Google ve Yandex Ads platformlarında veri odaklı reklam yönetimi, A/B testleri ve yüksek dönüşümlü (High-Conversion) kampanya stratejileri.'
+          desc: 'Meta, Google ve Yandex kampanyalarını hedef, ölçümleme ve performans verilerine göre yönetiyor; test ve optimizasyon çalışmaları yürütüyorum.'
         },
         pr: {
           title: 'Dijital Görünürlük & PR',
-          desc: 'Marka konumlandırma, kriz iletişimi yönetimi ve uluslararası medya akreditasyonu (IFJ) ile stratejik basın ilişkileri yönetimi.'
+          desc: 'Dijital içerik, marka iletişimi ve medya ilişkileri çalışmalarını bir araya getirerek markaların çevrim içi görünürlüğünü destekliyorum.'
         },
         training: {
           title: 'Eğitim & Danışmanlık',
-          desc: 'Profesyonel ve kurumsal dijital pazarlama eğitimleri, stratejik danışmanlık ve mentörlük programları.'
+          desc: 'Dijital pazarlama, yapay zekâ araçları ve pazarlama otomasyonu alanlarında kurumlara ve profesyonellere eğitim ve danışmanlık sunuyorum.'
         }
       }
     },
@@ -77,7 +77,7 @@ const translations = {
         title: 'Dijital Dünyayı Dönüştürüyorum',
         subtitle: 'Dijital Pazarlama & Yapay Zekâ Uzmanı | Uluslararası Medya Danışmanı | Gazeteci',
         badge: 'Antalya · Stockholm · Uzaktan',
-        summary: 'Antalya merkezli dijital pazarlama ve yapay zekâ pazarlama uzmanıyım. Turizm teknolojileri, performans pazarlaması, SEO ve uluslararası PR alanlarında 25+ markayla çalıştım; Dubai gayrimenkul projesinde 14 günde 800.000$+ satış dönüşümü sağladım.',
+        summary: 'Dijital pazarlama ve yapay zekâ uzmanıyım. Uluslararası basın kurumlarının Türkiye temsilcisiyim. Turizm, teknoloji, gayrimenkul ve medya alanlarında markaların dijital pazarlama, otomasyon, SEO ve performans süreçleri üzerinde çalışıyorum. Türkiye ve farklı uluslararası pazarlardaki proje deneyimimi, ölçülebilir ve uygulanabilir dijital çözümler geliştirmek için kullanıyorum.',
         cta: 'Projelerimi İncele',
         ctaSecondary: 'İletişime Geç'
       },
@@ -152,7 +152,7 @@ const translations = {
       locationLabel: 'Konum',
       locationValue: 'Antalya, Türkiye',
       socialMedia: 'Sosyal Medya',
-      summary: 'Dijital pazarlama, eğitim veya iş birliği için iletişime geçin. Formu doldurun ya da digital@batuhanates.com adresine doğrudan yazın.'
+      summary: 'Dijital pazarlama, pazarlama otomasyonu, yapay zekâ ve iletişim projeleri için benimle iletişime geçebilirsiniz. Projenizden kısaca bahsedin; size uygun sonraki adımı birlikte değerlendirelim.'
     },
     // Portfolio
     portfolio: {
@@ -162,7 +162,7 @@ const translations = {
       // 1. PMA Partner
       pma: {
         title: 'PMA Partner — Uluslararası Pazarlama, Medya & Teknoloji',
-        description: 'PMA Partner bünyesinde dört farklı ülkede turizm ve teknoloji markalarının dijital büyüme, pazarlama ve medya süreçlerinde aktif rol alıyorum. Dijital pazarlama stratejileri, SEO, Meta reklamları, içerik yönetimi, performans takibi, turizm teknolojileri, uluslararası ekiplerle koordinasyon ve yazılım/dijital ürün pazarlaması alanlarında çalışıyorum.',
+        description: 'Turizm ve teknoloji projelerinde dijital pazarlama, SEO, içerik, performans takibi ve pazarlama otomasyonu çalışmalarında görev alıyorum. Uluslararası ekiplerle koordinasyon içinde dijital büyüme ve pazarlama süreçlerini destekliyorum.',
         tag: 'Turizm & Teknoloji',
         metric1: '4 Farklı Ülke',
         metric2: 'Uluslararası Koordinasyon',
@@ -171,7 +171,7 @@ const translations = {
       // 2. Conti Group
       conti: {
         title: 'Conti Group — Satış, SEO & Performans Pazarlaması',
-        description: 'Conti Group için yürüttüğüm kampanyalarda şirketin en yüksek satış hacmine ve içerik izlenmesine ulaşıldı. SEO trafiği, Meta reklam performansı ve organik görünürlükte ölçülebilir artış sağladım.',
+        description: 'Conti Group için SEO, Meta reklamları ve dijital içerik çalışmalarında görev aldım. Kampanyalarla satış hacmi, organik görünürlük ve içerik performansını geliştirmeye odaklandım.',
         tag: 'Satış & SEO',
         metric1: 'En Yüksek Satış Hacmi',
         metric2: 'SEO Hacmi Artışı',
@@ -198,7 +198,7 @@ const translations = {
       // 5. Dubai Real Estate
       dubai: {
         title: 'Dubai Emlak — $800K+ Dönüşüm',
-        description: 'Dubai gayrimenkul pazarı için hazırladığım içerik ve satış stratejisiyle 14 günde 800.000$+ atfedilen satış dönüşümü sağladım. Toplam reklam harcaması 5.000 TL oldu.',
+        description: 'Dubai gayrimenkul projesinde, 14 günlük kampanya döneminde 800.000 ABD doları tutarında satış dönüşümü raporlandı.',
         tag: 'Gayrimenkul & ROI',
         metric1: '$800K+ Atfedilen Satış',
         metric2: '5.000 TL Reklam Harcaması',
@@ -308,20 +308,20 @@ const translations = {
       heroTitle: 'Dijital Dünyayı Keşfet',
       heroSubtitle: 'Benimle',
       aboutMe: 'Batuhan Ateş Kimdir?',
-      bio1: 'Batuhan Ateş, uluslararası saha deneyimine sahip, seçkin bir stratejik iletişim profesyonelidir. Dijital medya ekosistemini sınır ötesi etki oluşturmanın güçlü bir aracı olarak konumlandıran Ateş, veri odaklı dijital pazarlama teknolojilerini gelişmiş bir küresel temsil kabiliyetiyle birleştirerek kariyerini yüksek profilli markaların ve büyük ölçekli projelerin uluslararası itibarını inşa etmeye ve sürdürülebilir kılmaya adamıştır.',
-      bio2: 'Küresel operasyonel ağı; Portekiz, Hollanda, Belçika, Katar ve Birleşik Arap Emirlikleri gibi stratejik öneme sahip pazarlarda aktif saha deneyimine dayanmaktadır. Bu bölgelerde yerel pazar dinamiklerini ve karmaşık iletişim protokollerini doğrudan deneyimleyerek uzmanlaşmıştır.',
-      bio3: 'Türkçe, İngilizce, Almanca, Rusça, Kırgızca ve Kazakça dillerine hâkim olan Batuhan Ateş, Avrupa ile Avrasya coğrafyaları arasında güçlü bir çok dilli köprü görevi görmekte; dijital pazarlama ve medyayı modern çağın en etkili stratejik araçları olarak yeniden tanımlamaya devam etmektedir.',
-      bio4: 'Dubai gayrimenkul pazarlaması, uluslararası diplomasi haberciliği ve çok dilli medya koordinasyonu alanlarındaki uzmanlığıyla, markaların ve kurumların küresel görünürlüklerini artırmalarına yardımcı olmaktadır.',
+      bio1: 'Kariyerime gazetecilik ve medya alanında başladım; ardından dijital pazarlama, pazarlama teknolojileri ve yapay zekâ otomasyonu alanlarına yöneldim. Bu geçmiş, markaların dijital iletişim ve büyüme süreçlerine hem içerik hem de veri tarafından bakmamı sağlıyor.',
+      bio2: 'Turizm, teknoloji, medya ve gayrimenkul sektörlerinde Türkiye ve farklı uluslararası pazarlarda projelerde görev aldım. Uluslararası ekiplerle koordinasyon, performans pazarlaması, CRM ve otomasyon, SEO ve dijital iletişim alanlarında çalışmalar yürüttüm.',
+      bio3: 'Pazarlama teknolojileri ve yapay zekâ araçlarını, tekrarlayan işleri azaltan ve ekiplerin daha verimli çalışmasını destekleyen iş akışları tasarlamak için kullanıyorum. Farklı disiplinleri bir araya getirerek markaların hedeflerine uygun, ölçülebilir çözümler geliştirmeye odaklanıyorum.',
+      bio4: 'Türkçe ana dilim; Kırgızca C1, Kazakça B2 ve İngilizce B1 seviyesinde. Farklı kültür ve pazarlardaki deneyimimi, yerel dinamikleri anlayan ve uygulanabilir dijital stratejiler geliştirmek için kullanıyorum.',
       expertiseTitle: 'Uzmanlık Alanlarım',
       expertiseSubtitle: 'Neler Yapıyorum?',
       expertise1Title: 'Dijital Strateji',
-      expertise1Desc: 'Veri odaklı pazarlama stratejileri ile markanızı büyütüyorum',
+      expertise1Desc: 'Markaların hedeflerine ve mevcut verilerine göre dijital pazarlama ve büyüme çalışmalarını planlıyorum.',
       expertise2Title: 'İçerik Üretimi',
-      expertise2Desc: 'Yaratıcı ve viral içeriklerle dijital varlığınızı güçlendirin',
+      expertise2Desc: 'Markaların dijital kanalları için video, görsel ve metin içerikleri hazırlıyor; içerik süreçlerini pazarlama hedefleriyle uyumlu hâle getiriyorum.',
       expertise3Title: 'Uluslararası İletişim',
-      expertise3Desc: 'Küresel pazarlarda etkili iletişim stratejileri',
+      expertise3Desc: 'Farklı pazar ve ekiplerle yürütülen dijital iletişim, medya ve marka görünürlüğü çalışmalarını destekliyorum.',
       expertise4Title: 'Mobil Prodüksiyon',
-      expertise4Desc: 'Profesyonel video ve fotoğraf içerikleri üretiyorum',
+      expertise4Desc: 'Mobil cihazlar ve dijital platformlar için video ve fotoğraf içerikleri üretiyorum.',
       jobRefs: 'İş Referanslarım',
       successMetrics: 'Başarı Ölçütlerim',
       skills: 'Yeteneklerim',
@@ -343,7 +343,7 @@ const translations = {
       partnerContiDesc: 'Avrupa genelinde butik otel ve rezidans işletmeleri. Konukseverlik sektöründe yenilikçi yaklaşımlar.',
       partnerTypeTech: 'TravelTech',
       partnerTypeHotel: 'Otel Grubu',
-      summary: 'Gazetecilikten dijital pazarlamaya uzanan bir kariyer: Kırgızistan, Almanya, İsveç ve Türkiye\'de medya, turizm ve teknoloji markalarıyla çalıştım. PMA Partner\'da TravelTech ve pazarlama otomasyonu projelerini yönetiyorum.',
+      summary: 'Gazetecilikten dijital pazarlamaya uzanan kariyerimde; turizm, teknoloji, medya ve gayrimenkul alanlarında çalıştım. Pazarlama teknolojileri, performans pazarlaması, SEO, dijital iletişim ve yapay zekâ destekli otomasyon üzerine projeler yürütüyorum. Farklı disiplinleri bir araya getirerek markaların dijital hedeflerine uygun çözümler geliştirmeye odaklanıyorum.',
       experienceTitle: 'Deneyim',
       experienceSubtitle: 'Profesyonel geçmişim',
       experience: [
@@ -368,7 +368,7 @@ const translations = {
         { name: 'SEO Eğitimi 2025: Sıfırdan Uzmanlığa', issuer: 'Udemy', year: '2025' }
       ],
       languagesTitle: 'Diller',
-      languagesValue: 'Türkçe, İngilizce, Rusça, Kırgızca, Kazakça',
+      languagesValue: 'Türkçe (Ana dil), Kırgızca (C1), Kazakça (B2), İngilizce (B1)',
       educationTitle: 'Eğitim',
       educationValue: 'Kırgızistan-Türkiye Manas Üniversitesi',
       faqTitle: 'SSS',
@@ -376,8 +376,8 @@ const translations = {
       faq: [
         { q: 'Batuhan Ateş kimdir?', a: 'Antalya merkezli dijital pazarlama ve yapay zekâ pazarlama uzmanı, uluslararası medya danışmanı ve gazeteci. Türkiye, Almanya, İsveç, Kırgızistan ve BAE\'de medya, turizm ve teknoloji markalarıyla çalıştı.' },
         { q: 'Hangi hizmetleri veriyor?', a: 'Performans pazarlaması (Meta, Google, Yandex Ads), SEO, pazarlama otomasyonu ve CRM (HubSpot, Mautic, Zapier), yapay zekâ ile içerik üretimi, PR ve kurumsal iletişim, eğitim ve danışmanlık.' },
-        { q: 'Eğitimlere nasıl başvurulur?', a: 'Eğitimler sayfasındaki "Başvuru Yap" formunu doldurarak ya da digital@batuhanates.com adresine e-posta göndererek.' },
-        { q: 'Hangi dillerde çalışıyor?', a: 'Türkçe, İngilizce, Rusça, Kırgızca ve Kazakça.' }
+        { q: 'Eğitimlere nasıl başvurulur?', a: 'Eğitimler sayfasındaki Google Formu doldurarak ya da digital@batuhanates.com adresine e-posta göndererek.' },
+        { q: 'Hangi dillerde çalışıyor?', a: 'Türkçe (ana dil), Kırgızca (C1), Kazakça (B2) ve İngilizce (B1).' }
       ]
     },
     education: {
@@ -435,13 +435,13 @@ const translations = {
       title: 'Get to Know Me',
       subtitle: 'Digital has no limits,',
       subtitleHighlight: 'and neither does my field of work',
-      description1: 'I am a digital marketing and AI marketing expert, international media consultant, and journalist. I have worked with tourism, technology, and media brands in Kyrgyzstan, Germany, Sweden, the UAE, and Türkiye. I achieved $800,000+ in sales conversion in 14 days on a Dubai real estate project.',
-      description2: 'At PMA Partner I manage digital transformation projects in tourism technology and marketing automation. I work on international projects together with the Istanbul and Stockholm teams of a Munich-based TravelTech company.',
+      description1: 'I combine my background in journalism and media with digital marketing, marketing technologies and AI automation.',
+      description2: 'I have worked on projects in tourism, technology and media in Turkey and different international markets. I work on performance marketing, CRM and automation, SEO, digital communication and AI-supported workflows.',
       stats: {
-        brands: 'Brand and institution management',
-        international: 'International collaboration',
+        brands: 'Brands and institutions worked with',
+        international: 'International collaborations',
         success: 'Working languages',
-        engagement: 'Total content views'
+        engagement: 'Content impressions'
       },
       cta: 'About Page'
     },
@@ -454,27 +454,27 @@ const translations = {
       items: {
         martech: {
           title: 'Marketing Technology (MarTech) & Automation',
-          desc: 'Omnichannel automation setups with HubSpot and Mautic, system integrations with Zapier, and CRM-based sales funnel optimization.'
+          desc: 'With HubSpot, Mautic and automation tools, I help CRM, lead tracking and marketing processes work more efficiently.'
         },
         webdev: {
           title: 'Web Development & Technical SEO',
-          desc: 'HTML/CSS-based web development, WordPress management, and technical/content-focused SEO strategies that increase search engine visibility.'
+          desc: 'I work on improving websites\' search visibility and digital infrastructure through WordPress, web technologies and technical SEO.'
         },
         ai: {
           title: 'Generative AI',
-          desc: 'Advanced Prompt Engineering, AI-powered content/design workflows, and AI automation for operational efficiency improvements.'
+          desc: 'I design workflows for content, analysis and marketing processes using the Claude API and generative AI tools.'
         },
         performance: {
           title: 'Performance Marketing',
-          desc: 'Data-driven ad management on Meta, Google, and Yandex Ads platforms, A/B testing, and high-conversion campaign strategies.'
+          desc: 'I manage Meta, Google and Yandex campaigns based on goals, measurement and performance data, and run testing and optimization work.'
         },
         pr: {
           title: 'Digital Visibility & PR',
-          desc: 'Brand positioning, crisis communication management, and strategic press relations with international media accreditation (IFJ).'
+          desc: 'I bring together digital content, brand communication and media relations to support brands\' online visibility.'
         },
         training: {
           title: 'Training & Consulting',
-          desc: 'Professional and corporate digital marketing training, strategic consulting, and mentorship programs.'
+          desc: 'I provide training and consulting to organizations and professionals in digital marketing, AI tools and marketing automation.'
         }
       }
     },
@@ -483,7 +483,7 @@ const translations = {
         title: 'Transforming the Digital World',
         subtitle: 'Digital Marketing & AI Expert | International Media Consultant | Journalist',
         badge: 'Antalya · Stockholm · Remote',
-        summary: 'I am a digital marketing and AI marketing expert based in Antalya. I have worked with 25+ brands in tourism technology, performance marketing, SEO, and international PR, and achieved $800,000+ in sales conversion in 14 days on a Dubai real estate project.',
+        summary: 'I am a digital marketing and AI expert. I represent international press institutions in Turkey. I work on brands\' digital marketing, automation, SEO and performance processes in tourism, technology, real estate and media. I use my project experience in Turkey and different international markets to develop measurable and practical digital solutions.',
         cta: 'View Projects',
         ctaSecondary: 'Contact'
       },
@@ -556,7 +556,7 @@ const translations = {
       locationLabel: 'Location',
       locationValue: 'Antalya, Turkey',
       socialMedia: 'Social Media',
-      summary: 'Get in touch for digital marketing, training, or a partnership. Fill in the form or write directly to digital@batuhanates.com.'
+      summary: 'You can contact me for digital marketing, marketing automation, AI and communication projects. Tell me briefly about your project, and we can evaluate the next step together.'
     },
     portfolio: {
       certificates: 'Certificates and Achievements',
@@ -565,7 +565,7 @@ const translations = {
       // 1. PMA Partner
       pma: {
         title: 'PMA Partner — International Marketing, Media & Technology',
-        description: 'At PMA Partner, I actively take part in digital growth, marketing, and media processes of tourism and technology brands in four different countries. I work in areas such as digital marketing strategies, SEO, Meta ads, content management, performance tracking, tourism technologies, international team coordination, and software/digital product marketing.',
+        description: 'I work on digital marketing, SEO, content, performance tracking and marketing automation for tourism and technology projects. I support digital growth and marketing processes in coordination with international teams.',
         tag: 'Tourism & Technology',
         metric1: '4 Different Countries',
         metric2: 'International Coordination',
@@ -574,7 +574,7 @@ const translations = {
       // 2. Conti Group
       conti: {
         title: 'Conti Group — Sales, SEO & Performance Marketing',
-        description: 'In the campaigns I ran for Conti Group, the company reached its highest sales volume and content views. I delivered measurable growth in SEO traffic, Meta ad performance, and organic visibility.',
+        description: 'I worked on SEO, Meta ads and digital content for Conti Group. I focused on improving sales volume, organic visibility and content performance through campaigns.',
         tag: 'Sales & SEO',
         metric1: 'Highest Sales Volume',
         metric2: 'SEO Volume Increase',
@@ -601,7 +601,7 @@ const translations = {
       // 5. Dubai Real Estate
       dubai: {
         title: 'Dubai Real Estate — $800K+ Conversion',
-        description: 'With the content and sales strategy I prepared for the Dubai real estate market, I achieved $800,000+ in attributed sales conversion in 14 days. Total ad spend was 5,000 TL.',
+        description: 'For the Dubai real estate project, sales conversion of USD 800,000 was reported during the 14-day campaign period.',
         tag: 'Real Estate & ROI',
         metric1: '$800K+ Attributed Sales',
         metric2: '5,000 TL Ad Spend',
@@ -711,20 +711,20 @@ const translations = {
       heroTitle: 'Explore the Digital World',
       heroSubtitle: 'With Me',
       aboutMe: 'Who is Batuhan Ateş?',
-      bio1: 'Batuhan Ateş is an elite strategic communications professional with international field experience. Positioning the digital media ecosystem as a powerful tool for cross-border impact, Ateş combines data-driven digital marketing technologies with advanced global representation capabilities, dedicating his career to building and sustaining the international reputation of high-profile brands and large-scale projects.',
-      bio2: 'His global operational network is based on active field experience in strategically important markets such as Portugal, Netherlands, Belgium, Qatar, and the United Arab Emirates. In these regions, he has developed expertise by directly experiencing local market dynamics and complex communication protocols.',
-      bio3: 'Proficient in Turkish, English, German, Russian, Kyrgyz, and Kazakh, Batuhan Ateş serves as a powerful multilingual bridge between Europe and Eurasia geographies; continuing to redefine digital marketing and media as the most effective strategic tools of the modern era.',
-      bio4: 'With expertise in Dubai real estate marketing, international diplomacy journalism, and multilingual media coordination, he helps brands and institutions increase their global visibility.',
+      bio1: 'I started my career in journalism and media, then moved into digital marketing, marketing technologies and AI automation. This background allows me to look at brands\' digital communication and growth processes from both a content and a data perspective.',
+      bio2: 'I have worked on projects in tourism, technology, media and real estate in Turkey and different international markets. I have worked on international team coordination, performance marketing, CRM and automation, SEO and digital communication.',
+      bio3: 'I use marketing technologies and AI tools to design workflows that reduce repetitive work and help teams work more efficiently. I focus on bringing different disciplines together to develop measurable solutions that fit brands\' goals.',
+      bio4: 'Turkish is my native language; I have C1 Kyrgyz, B2 Kazakh and B1 English. I use my experience across different cultures and markets to develop practical digital strategies that understand local dynamics.',
       expertiseTitle: 'My Expertise',
       expertiseSubtitle: 'What Do I Do?',
       expertise1Title: 'Digital Strategy',
-      expertise1Desc: 'Growing your brand with data-driven marketing strategies',
+      expertise1Desc: 'I plan digital marketing and growth work based on brands\' goals and existing data.',
       expertise2Title: 'Content Production',
-      expertise2Desc: 'Strengthening your digital presence with creative content',
+      expertise2Desc: 'I produce video, visual and text content for brands\' digital channels and align content processes with marketing goals.',
       expertise3Title: 'International Communication',
-      expertise3Desc: 'Effective communication strategies in global markets',
+      expertise3Desc: 'I support digital communication, media and brand visibility work carried out with different markets and teams.',
       expertise4Title: 'Mobile Production',
-      expertise4Desc: 'Producing professional video and photo content',
+      expertise4Desc: 'I produce video and photo content for mobile devices and digital platforms.',
       jobRefs: 'Job References',
       successMetrics: 'Success Metrics',
       skills: 'My Skills',
@@ -746,7 +746,7 @@ const translations = {
       partnerContiDesc: 'Boutique hotels and residences across Europe. Innovative approaches in hospitality industry.',
       partnerTypeTech: 'TravelTech',
       partnerTypeHotel: 'Hotel Group',
-      summary: 'A career that runs from journalism to digital marketing: I have worked with media, tourism, and technology brands in Kyrgyzstan, Germany, Sweden, and Türkiye. At PMA Partner I manage TravelTech and marketing automation projects.',
+      summary: 'Across my career, from journalism to digital marketing, I have worked in tourism, technology, media and real estate. I run projects on marketing technologies, performance marketing, SEO, digital communication and AI-supported automation. I focus on bringing different disciplines together to develop solutions that fit brands\' digital goals.',
       experienceTitle: 'Experience',
       experienceSubtitle: 'My professional background',
       experience: [
@@ -771,7 +771,7 @@ const translations = {
         { name: 'SEO Training 2025: From Beginner to Expert', issuer: 'Udemy', year: '2025' }
       ],
       languagesTitle: 'Languages',
-      languagesValue: 'Turkish, English, Russian, Kyrgyz, Kazakh',
+      languagesValue: 'Turkish (Native), Kyrgyz (C1), Kazakh (B2), English (B1)',
       educationTitle: 'Education',
       educationValue: 'Kyrgyzstan-Türkiye Manas University',
       faqTitle: 'FAQ',
@@ -779,8 +779,8 @@ const translations = {
       faq: [
         { q: 'Who is Batuhan Ateş?', a: 'A digital marketing and AI marketing expert, international media consultant, and journalist based in Antalya. He has worked with media, tourism, and technology brands in Türkiye, Germany, Sweden, Kyrgyzstan, and the UAE.' },
         { q: 'What services does he provide?', a: 'Performance marketing (Meta, Google, Yandex Ads), SEO, marketing automation and CRM (HubSpot, Mautic, Zapier), AI content production, PR and corporate communication, training and consulting.' },
-        { q: 'How can I apply for the trainings?', a: 'By filling in the "Apply" form on the Trainings page or by sending an email to digital@batuhanates.com.' },
-        { q: 'Which languages does he work in?', a: 'Turkish, English, Russian, Kyrgyz, and Kazakh.' }
+        { q: 'How can I apply for the trainings?', a: 'By filling in the Google Form on the Trainings page or by sending an email to digital@batuhanates.com.' },
+        { q: 'Which languages does he work in?', a: 'Turkish (native), Kyrgyz (C1), Kazakh (B2) and English (B1).' }
       ]
     },
     education: {
@@ -838,13 +838,13 @@ const translations = {
       title: 'Lernen Sie mich kennen',
       subtitle: 'Das Digitale kennt keine Grenzen,',
       subtitleHighlight: 'mein Arbeitsfeld ebenso wenig',
-      description1: 'Ich bin Experte für Digitalmarketing und KI-Marketing, internationaler Medienberater und Journalist. Ich habe mit Tourismus-, Technologie- und Medienmarken in Kirgisistan, Deutschland, Schweden, den VAE und der Türkei gearbeitet. Bei einem Dubai-Immobilienprojekt erzielte ich in 14 Tagen über 800.000$ Verkaufskonversion.',
-      description2: 'Bei PMA Partner leite ich digitale Transformationsprojekte in Tourismustechnologie und Marketing-Automatisierung. Gemeinsam mit den Istanbuler und Stockholmer Teams eines Münchner TravelTech-Unternehmens arbeite ich an internationalen Projekten.',
+      description1: 'Ich verbinde meinen Hintergrund in Journalismus und Medien mit Digitalmarketing, Marketing-Technologien und KI-Automatisierung.',
+      description2: 'Ich habe an Projekten in den Bereichen Tourismus, Technologie und Medien in der Türkei und in verschiedenen internationalen Märkten gearbeitet. Ich arbeite an Performance-Marketing, CRM und Automatisierung, SEO, digitaler Kommunikation und KI-gestützten Workflows.',
       stats: {
-        brands: 'Marken- und Institutionsmanagement',
-        international: 'Internationale Zusammenarbeit',
+        brands: 'Marken und Institutionen',
+        international: 'Internationale Kooperationen',
         success: 'Arbeitssprachen',
-        engagement: 'Gesamte Content-Aufrufe'
+        engagement: 'Content-Impressionen'
       },
       cta: 'Über-mich-Seite'
     },
@@ -857,27 +857,27 @@ const translations = {
       items: {
         martech: {
           title: 'Marketing-Technologie (MarTech) & Automation',
-          desc: 'Omnichannel-Automatisierung mit HubSpot und Mautic, Systemintegrationen mit Zapier und CRM-basierte Sales-Funnel-Optimierung.'
+          desc: 'Mit HubSpot, Mautic und Automatisierungstools helfe ich dabei, CRM-, Lead-Tracking- und Marketingprozesse effizienter zu gestalten.'
         },
         webdev: {
           title: 'Webentwicklung & Technisches SEO',
-          desc: 'HTML/CSS-basierte Webentwicklung, WordPress-Management und technische/inhaltsbasierte SEO-Strategien zur Erhöhung der Suchmaschinensichtbarkeit.'
+          desc: 'Ich arbeite mit WordPress, Webtechnologien und technischem SEO daran, die Suchsichtbarkeit und die digitale Infrastruktur von Websites zu verbessern.'
         },
         ai: {
           title: 'Generative KI',
-          desc: 'Fortgeschrittenes Prompt Engineering, KI-gestützte Inhalts-/Design-Workflows und KI-Automatisierung zur operativen Effizienzsteigerung.'
+          desc: 'Mit der Claude API und generativen KI-Tools gestalte ich Workflows für Content-, Analyse- und Marketingprozesse.'
         },
         performance: {
           title: 'Performance-Marketing',
-          desc: 'Datengesteuertes Anzeigenmanagement auf Meta, Google und Yandex Ads Plattformen, A/B-Tests und High-Conversion-Kampagnenstrategien.'
+          desc: 'Ich manage Meta-, Google- und Yandex-Kampagnen anhand von Zielen, Messung und Performance-Daten und führe Tests und Optimierungen durch.'
         },
         pr: {
           title: 'Digitale Sichtbarkeit & PR',
-          desc: 'Markenpositionierung, Krisenkommunikationsmanagement und strategische Pressebeziehungen mit internationaler Medienakkreditierung (IFJ).'
+          desc: 'Ich verbinde digitale Inhalte, Markenkommunikation und Medienbeziehungen, um die Online-Sichtbarkeit von Marken zu unterstützen.'
         },
         training: {
           title: 'Schulung & Beratung',
-          desc: 'Professionelle und unternehmensbezogene Digitalmarketing-Schulungen, strategische Beratung und Mentoring-Programme.'
+          desc: 'Ich biete Schulungen und Beratung für Organisationen und Fachleute in Digitalmarketing, KI-Tools und Marketing-Automatisierung an.'
         }
       }
     },
@@ -886,7 +886,7 @@ const translations = {
         title: 'Die digitale Welt transformieren',
         subtitle: 'Digitalmarketing- & KI-Experte | Internationaler Medienberater | Journalist',
         badge: 'Antalya · Stockholm · Remote',
-        summary: 'Ich bin Experte für Digitalmarketing und KI-Marketing mit Sitz in Antalya. Ich habe mit über 25 Marken in Tourismustechnologie, Performance-Marketing, SEO und internationaler PR gearbeitet und bei einem Dubai-Immobilienprojekt in 14 Tagen über 800.000$ Verkaufskonversion erzielt.',
+        summary: 'Ich bin Experte für Digitalmarketing und KI. Ich vertrete internationale Presseinstitutionen in der Türkei. Ich arbeite an digitalen Marketing-, Automatisierungs-, SEO- und Performance-Prozessen von Marken in den Bereichen Tourismus, Technologie, Immobilien und Medien. Meine Projekterfahrung in der Türkei und in verschiedenen internationalen Märkten nutze ich, um messbare und praktikable digitale Lösungen zu entwickeln.',
         cta: 'Projekte ansehen',
         ctaSecondary: 'Kontakt'
       },
@@ -959,7 +959,7 @@ const translations = {
       locationLabel: 'Standort',
       locationValue: 'Antalya, Türkei',
       socialMedia: 'Soziale Medien',
-      summary: 'Kontaktieren Sie mich für Digitalmarketing, Schulungen oder eine Partnerschaft. Füllen Sie das Formular aus oder schreiben Sie direkt an digital@batuhanates.com.'
+      summary: 'Sie können mich für Projekte in den Bereichen Digitalmarketing, Marketing-Automatisierung, KI und Kommunikation kontaktieren. Erzählen Sie mir kurz von Ihrem Projekt; gemeinsam können wir den nächsten passenden Schritt bewerten.'
     },
     portfolio: {
       certificates: 'Zertifikate und Erfolge',
@@ -968,7 +968,7 @@ const translations = {
       // 1. PMA Partner
       pma: {
         title: 'PMA Partner — Internationales Marketing, Medien & Technologie',
-        description: 'Bei PMA Partner bin ich aktiv an digitalem Wachstum, Marketing und Medienprozessen von Tourismus- und Technologiemarken in vier verschiedenen Ländern beteiligt. Ich arbeite in Bereichen wie digitale Marketingstrategien, SEO, Meta-Anzeigen, Content-Management, Performance-Tracking, Tourismustechnologien, internationaler Teamkoordination und Software-/Digitalproduktmarketing.',
+        description: 'Ich arbeite an Digitalmarketing, SEO, Content, Performance-Tracking und Marketing-Automatisierung für Tourismus- und Technologieprojekte. In Abstimmung mit internationalen Teams unterstütze ich digitale Wachstums- und Marketingprozesse.',
         tag: 'Tourismus & Technologie',
         metric1: '4 Verschiedene Länder',
         metric2: 'Internationale Koordination',
@@ -977,7 +977,7 @@ const translations = {
       // 2. Conti Group
       conti: {
         title: 'Conti Group — Vertrieb, SEO & Performance-Marketing',
-        description: 'In den Kampagnen, die ich für Conti Group durchführte, erreichte das Unternehmen sein höchstes Verkaufsvolumen und die höchsten Content-Aufrufe. Ich erzielte messbares Wachstum bei SEO-Traffic, Meta-Anzeigenleistung und organischer Sichtbarkeit.',
+        description: 'Für Conti Group war ich in den Bereichen SEO, Meta-Anzeigen und digitale Inhalte tätig. Mit Kampagnen konzentrierte ich mich auf die Verbesserung von Verkaufsvolumen, organischer Sichtbarkeit und Content-Performance.',
         tag: 'Vertrieb & SEO',
         metric1: 'Höchstes Verkaufsvolumen',
         metric2: 'SEO-Volumensteigerung',
@@ -1004,7 +1004,7 @@ const translations = {
       // 5. Dubai Real Estate
       dubai: {
         title: 'Dubai Immobilien — $800K+ Konversion',
-        description: 'Mit dem Content und der Verkaufsstrategie, die ich für den Dubai-Immobilienmarkt erstellte, erzielte ich in 14 Tagen über 800.000$ an zugeschriebenem Verkaufsumsatz. Die gesamten Werbeausgaben betrugen 5.000 TL.',
+        description: 'Für das Dubai-Immobilienprojekt wurde während der 14-tägigen Kampagnenphase eine Verkaufskonversion von 800.000 USD gemeldet.',
         tag: 'Immobilien & ROI',
         metric1: '$800K+ Zugeschriebener Umsatz',
         metric2: '5.000 TL Werbeausgaben',
@@ -1114,20 +1114,20 @@ const translations = {
       heroTitle: 'Entdecken Sie die digitale Welt',
       heroSubtitle: 'Mit mir',
       aboutMe: 'Wer ist Batuhan Ateş?',
-      bio1: 'Batuhan Ateş ist ein erstklassiger Fachmann für strategische Kommunikation mit internationaler Felderfahrung. Ateş positioniert das digitale Medienökosystem als wirksames Instrument zur grenzüberschreitenden Einflussnahme und kombiniert datengesteuerte digitale Marketingtechnologien mit fortschrittlichen globalen Vertretungsfähigkeiten, um seine Karriere dem Aufbau und der Aufrechterhaltung des internationalen Rufs von hochkarätigen Marken und Großprojekten zu widmen.',
-      bio2: 'Sein globales operatives Netzwerk basiert auf aktiver Felderfahrung in strategisch wichtigen Märkten wie Portugal, Niederlande, Belgien, Katar und den Vereinigten Arabischen Emiraten. In diesen Regionen hat er Expertise entwickelt, indem er lokale Marktdynamiken und komplexe Kommunikationsprotokolle direkt erlebt hat.',
-      bio3: 'Batuhan Ateş beherrscht Türkisch, Englisch, Deutsch, Russisch, Kirgisisch und Kasachisch und fungiert als starke mehrsprachige Brücke zwischen Europa und Eurasien; und setzt die Neudefinition von digitalem Marketing und Medien als die effektivsten strategischen Werkzeuge der modernen Ära fort.',
-      bio4: 'Mit Expertise in Weißem-Haus-Kommunikationsstrategien, Dubai-Immobilienmarketing, internationaler Diplomatie-Journalismus und mehrsprachiger Medienkoordination hilft er Marken und Institutionen, ihre globale Sichtbarkeit zu erhöhen.',
+      bio1: 'Meine Laufbahn begann im Journalismus und Medienbereich; anschließend wechselte ich in Digitalmarketing, Marketing-Technologien und KI-Automatisierung. Dieser Hintergrund ermöglicht es mir, digitale Kommunikations- und Wachstumsprozesse von Marken sowohl aus Inhalts- als auch aus Datenperspektive zu betrachten.',
+      bio2: 'Ich habe an Projekten in den Bereichen Tourismus, Technologie, Medien und Immobilien in der Türkei und in verschiedenen internationalen Märkten gearbeitet. Ich war in internationaler Teamkoordination, Performance-Marketing, CRM und Automatisierung, SEO und digitaler Kommunikation tätig.',
+      bio3: 'Ich nutze Marketing-Technologien und KI-Tools, um Workflows zu gestalten, die repetitive Arbeit reduzieren und Teams effizienter arbeiten lassen. Mein Fokus liegt darauf, verschiedene Disziplinen zu verbinden und messbare Lösungen zu entwickeln, die zu den Zielen von Marken passen.',
+      bio4: 'Türkisch ist meine Muttersprache; ich spreche Kirgisisch auf C1, Kasachisch auf B2 und Englisch auf B1. Ich nutze meine Erfahrung in verschiedenen Kulturen und Märkten, um praktische digitale Strategien zu entwickeln, die lokale Dynamiken verstehen.',
       expertiseTitle: 'Meine Expertise',
       expertiseSubtitle: 'Was ich mache?',
       expertise1Title: 'Digitale Strategie',
-      expertise1Desc: 'Ihr Wachstum mit datengesteuerten Marketingstrategien',
+      expertise1Desc: 'Ich plane Digitalmarketing- und Wachstumsarbeit auf Basis der Ziele und vorhandenen Daten von Marken.',
       expertise2Title: 'Inhaltsproduktion',
-      expertise2Desc: 'Ihre digitale Präsenz mit kreativen Inhalten stärken',
+      expertise2Desc: 'Ich erstelle Video-, Bild- und Textinhalte für die digitalen Kanäle von Marken und bringe Content-Prozesse mit den Marketingzielen in Einklang.',
       expertise3Title: 'Internationale Kommunikation',
-      expertise3Desc: 'Effektive Kommunikationsstrategien auf globalen Märkten',
+      expertise3Desc: 'Ich unterstütze digitale Kommunikations-, Medien- und Markensichtbarkeitsarbeit mit verschiedenen Märkten und Teams.',
       expertise4Title: 'Mobile Produktion',
-      expertise4Desc: 'Professionelle Video- und Fotoinhalte produzieren',
+      expertise4Desc: 'Ich produziere Video- und Fotoinhalte für mobile Geräte und digitale Plattformen.',
       jobRefs: 'Arbeitsreferenzen',
       successMetrics: 'Erfolgsmetriken',
       skills: 'Meine Fähigkeiten',
@@ -1149,7 +1149,7 @@ const translations = {
       partnerContiDesc: 'Boutique-Hotels und Residenzen in ganz Europa. Innovative Ansätze in der Gastfreundschaft.',
       partnerTypeTech: 'TravelTech',
       partnerTypeHotel: 'Hotelgruppe',
-      summary: 'Eine Karriere vom Journalismus zum Digitalmarketing: Ich habe mit Medien-, Tourismus- und Technologiemarken in Kirgisistan, Deutschland, Schweden und der Türkei gearbeitet. Bei PMA Partner leite ich TravelTech- und Marketing-Automatisierungsprojekte.',
+      summary: 'In meiner Laufbahn vom Journalismus zum Digitalmarketing habe ich in den Bereichen Tourismus, Technologie, Medien und Immobilien gearbeitet. Ich leite Projekte zu Marketing-Technologien, Performance-Marketing, SEO, digitaler Kommunikation und KI-gestützter Automatisierung. Mein Fokus liegt darauf, verschiedene Disziplinen zu verbinden und Lösungen zu entwickeln, die zu den digitalen Zielen von Marken passen.',
       experienceTitle: 'Erfahrung',
       experienceSubtitle: 'Mein beruflicher Werdegang',
       experience: [
@@ -1174,7 +1174,7 @@ const translations = {
         { name: 'SEO-Schulung 2025: Vom Anfänger zum Experten', issuer: 'Udemy', year: '2025' }
       ],
       languagesTitle: 'Sprachen',
-      languagesValue: 'Türkisch, Englisch, Russisch, Kirgisisch, Kasachisch',
+      languagesValue: 'Türkisch (Muttersprache), Kirgisisch (C1), Kasachisch (B2), Englisch (B1)',
       educationTitle: 'Ausbildung',
       educationValue: 'Kirgisistan-Türkei Manas Universität',
       faqTitle: 'FAQ',
@@ -1182,8 +1182,8 @@ const translations = {
       faq: [
         { q: 'Wer ist Batuhan Ateş?', a: 'Ein Experte für Digitalmarketing und KI-Marketing, internationaler Medienberater und Journalist mit Sitz in Antalya. Er hat mit Medien-, Tourismus- und Technologiemarken in der Türkei, Deutschland, Schweden, Kirgisistan und den VAE gearbeitet.' },
         { q: 'Welche Leistungen bietet er an?', a: 'Performance-Marketing (Meta, Google, Yandex Ads), SEO, Marketing-Automatisierung und CRM (HubSpot, Mautic, Zapier), KI-Content-Produktion, PR und Unternehmenskommunikation, Schulung und Beratung.' },
-        { q: 'Wie kann man sich für die Schulungen bewerben?', a: 'Indem man das Formular "Jetzt bewerben" auf der Schulungsseite ausfüllt oder eine E-Mail an digital@batuhanates.com sendet.' },
-        { q: 'In welchen Sprachen arbeitet er?', a: 'Türkisch, Englisch, Russisch, Kirgisisch und Kasachisch.' }
+        { q: 'Wie kann man sich für die Schulungen bewerben?', a: 'Indem man das Google-Formular auf der Schulungsseite ausfüllt oder eine E-Mail an digital@batuhanates.com sendet.' },
+        { q: 'In welchen Sprachen arbeitet er?', a: 'Türkisch (Muttersprache), Kirgisisch (C1), Kasachisch (B2) und Englisch (B1).' }
       ]
     },
     education: {

@@ -95,17 +95,17 @@ export const pageMeta = {
     tr: {
       title: 'İletişim – Batuhan Ateş',
       description:
-        'Dijital pazarlama, eğitim veya iş birliği için iletişime geçin: digital@batuhanates.com',
+        'Dijital pazarlama, pazarlama otomasyonu, yapay zekâ ve iletişim projeleri için benimle iletişime geçin: digital@batuhanates.com',
     },
     en: {
       title: 'Contact – Batuhan Ateş',
       description:
-        'Get in touch for digital marketing, training, or a partnership: digital@batuhanates.com',
+        'Contact me for digital marketing, marketing automation, AI and communication projects: digital@batuhanates.com',
     },
     de: {
       title: 'Kontakt – Batuhan Ateş',
       description:
-        'Kontaktieren Sie mich für Digitalmarketing, Schulungen oder eine Partnerschaft: digital@batuhanates.com',
+        'Kontaktieren Sie mich für Projekte in Digitalmarketing, Marketing-Automatisierung, KI und Kommunikation: digital@batuhanates.com',
     },
   },
 }

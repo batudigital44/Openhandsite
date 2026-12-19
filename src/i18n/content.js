@@ -404,28 +404,28 @@ export const aboutWhy = {
     items: [
       {
         title: `"Gazeteci Refleksini" Pazarlamaya Entegre Etmesi`,
-        body: `Birçok dijital pazarlamacı sadece metriklere ve bütçelere odaklanırken, onun en büyük gücü ajans haberciliği ve foto-muhabirliği (IFJ Akreditasyonlu) geçmişidir.`,
-        backstage: `Geçmiş kariyerinde uluslararası protokoller, mitingler ve doğal afet alanları gibi yüksek stresli sahalarda canlı yayın ve drone operasyonları yönetmiştir. Bu durum ona, CONTI veya DNA Hotels gibi dev yapılarda aniden gelişebilecek küresel PR krizlerinde, paniklemeden ve saniyeler içinde "kriz manevrası" yapabilme yeteneği kazandırmıştır.`
+        body: `Gazetecilik ve saha haberciliği geçmişim, dijital pazarlamada içerik ve iletişim süreçlerine farklı bir bakış açısı kazandırıyor.`,
+        backstage: `Uluslararası protokoller, etkinlikler ve saha çalışmalarında edindiğim deneyim, hızlı karar verme ve kriz anlarında iletişimi yönetme konusunda bana pratik bir altyapı sağladı.`
       },
       {
         title: `Yapay Zekayı "Araç" Değil "Ekip Arkadaşı" Olarak Görmesi`,
-        body: `Generative AI (Üretken Yapay Zeka) dünyasında herkes hazır şablonlar veya basit komutlar kullanırken, onun farkı yapay zekayı bir insan gibi eğitebilmesidir.`,
-        backstage: `PMA Partner bünyesindeki Gravity projesinde ve diğer AI-native SaaS platformlarında, yapay zekanın "kültürel nüansları ve lüks segment dilini" anlayabilmesi için çok katmanlı, özel Prompt Mimarileri kurgulamıştır. Yapay zekaya sadece metin yazdırmaz; onun hedef kitle analitiği yapmasını ve tüketici davranışlarını modellemesini sağlayan arka plan algoritmalarını kodlar. Teknolojideki lakabı bu yüzden bir nevi "AI fısıldayıcısı"dır.`
+        body: `Yapay zekâ araçlarını içerik, analiz ve pazarlama iş akışlarında amaca uygun şekilde kullanıyorum.`,
+        backstage: `GenAI araçlarını pazarlama süreçlerine entegre ederek tekrarlayan işleri azaltan ve ekiplerin verimli çalışmasını destekleyen iş akışları tasarlıyorum.`
       },
       {
         title: `Sahne Arkasında Kalma Tercihi`,
-        body: `Münih, Dubai, Stockholm ve Lizbon hattında, milyon dolarlık küresel turizm ve teknoloji projelerinin dijital komuta merkezini yönetmesine rağmen, kendi kişisel markasını son derece minimalist tutar.`,
-        backstage: `Portfolyosunda 25'ten fazla büyük ölçekli küresel marka yönetimi ve milyonlarca reklam etkileşimi bulunmasına rağmen, sahnede kendi adının bağırmasını istemez. O, yönettiği markaların büyüme grafiklerinin (ROI) konuşmasını tercih eden, uluslararası iş dünyasının tam güvenini kazanmış tipik bir "gölge stratejist" profilidir.`
+        body: `Uluslararası turizm ve teknoloji projelerinde dijital pazarlama ve iletişim çalışmalarında görev alıyorum.`,
+        backstage: `Farklı sektör ve ülkelerdeki ekiplerle proje bazlı iş birliği deneyimim bulunuyor. İşin sonuçlarına ve ekip çalışmasına odaklanmayı, öne çıkmaya tercih ediyorum.`
       },
       {
         title: `Multidisipliner "Köprü" Olma Yeteneği`,
-        body: `Şirketlerin en büyük problemi, farklı departmanların (yazılımcılar, kreatifler ve CEO'lar) birbirini anlamamasıdır. Batuhan'ın iş ortamlarında fark yaratan yönü, bu üç dünyanın da dilini çok iyi konuşmasıdır.`,
-        backstage: `Geçmişte Almanya merkezli Mediawirt gibi şirketlerin B2B e-ticaret dönüşümlerini yönetirken; sistemleri birbirine bağlayan teknik entegrasyonları (HubSpot, Mautic, Zapier) bizzat kurgulamıştır. Teknik SEO mimarisini bir yazılımcı gibi tartışabilir, görsel estetiği bir sanat yönetmeni gibi eleştirebilir ve günün sonunda işin finansal getirisini bir CEO gibi raporlayabilir.`
+        body: `Farklı disiplinlerden ekiplerle ortak dil kurabiliyor; teknik, kreatif ve yönetim tarafını aynı projede buluşturabiliyorum.`,
+        backstage: `Yazılım, tasarım ve iş geliştirme ekipleriyle çalışırken teknik gereksinimleri, görsel hedefleri ve ticari beklentileri birlikte değerlendiriyorum.`
       },
       {
         title: `Coğrafi ve Kültürel Adaptasyon Hızı`,
-        body: `Kırgızistan Manas Üniversitesi'nde aldığı gazetecilik eğitimi, ona sadece bir diploma değil, Avrasya ve Rus dilli pazarların sosyolojik kodlarını kazandırdı.`,
-        backstage: `Eğitim yıllarında T.C. Bişkek Büyükelçiliği TTEÖMER bünyesinde ilk kurumsal dijital medya stratejisini ve multimedya prodüksiyonlarını hayata geçirerek genç yaşta diplomatik iletişim kaslarını geliştirmiştir. Bu çok kültürlü geçmiş (Orta Asya, Avrupa, Orta Doğu), bugün farklı ülkelerdeki yerel turist profillerini ve iş yapış şekillerini anında çözmesini sağlamaktadır.`
+        body: `Farklı kültür ve pazarlarda çalışma deneyimim, yerel dinamikleri daha hızlı anlamama yardımcı oluyor.`,
+        backstage: `Kırgızistan, Almanya, İsveç, BAE ve Türkiye'de edindiğim deneyim, farklı ekiplerle çalışırken iletişim ve uyum konusunda pratik bir bakış açısı sağlıyor.`
       }
     ]
   },
@@ -435,28 +435,28 @@ export const aboutWhy = {
     items: [
       {
         title: `Integrating a "Journalist's Reflex" into Marketing`,
-        body: `While many digital marketers focus only on metrics and budgets, his greatest strength is his background in agency reporting and photojournalism (IFJ accredited).`,
-        backstage: `He has managed live broadcasts and drone operations in high-pressure fields such as international protocols, rallies and natural disaster zones. This gave him the ability to perform a "crisis maneuver" within seconds, without panic, in global PR crises that can suddenly erupt at giants like CONTI or DNA Hotels.`
+        body: `My background in journalism and field reporting brings a different perspective to content and communication processes in digital marketing.`,
+        backstage: `Experience in international protocols, events and field work gave me a practical foundation for making quick decisions and managing communication in crisis moments.`
       },
       {
         title: `Treating AI as a "Teammate", Not a "Tool"`,
-        body: `In the world of generative AI, everyone uses ready-made templates or simple prompts; his difference is that he can train AI like a human.`,
-        backstage: `On the Gravity project at PMA Partner and other AI-native SaaS platforms, he built multi-layered, custom prompt architectures so AI could understand "cultural nuances and the language of the luxury segment". He does not just make AI write text; he codes the background algorithms that let it analyze target audiences and model consumer behavior. That is why his nickname in tech is something of an "AI whisperer".`
+        body: `I use AI tools appropriately in content, analysis and marketing workflows.`,
+        backstage: `I integrate GenAI tools into marketing processes to design workflows that reduce repetitive work and help teams work more efficiently.`
       },
       {
         title: `Preference for Staying Behind the Scenes`,
-        body: `Although he runs the digital command center of million-dollar global tourism and technology projects across Munich, Dubai, Stockholm and Lisbon, he keeps his personal brand extremely minimal.`,
-        backstage: `Despite managing more than 25 large-scale global brands and millions of ad interactions in his portfolio, he does not want his own name shouted on stage. He is a typical "shadow strategist" who prefers the growth charts (ROI) of the brands he manages to speak, and who has earned the full trust of the international business world.`
+        body: `I take part in digital marketing and communication work for international tourism and technology projects.`,
+        backstage: `I have project-based collaboration experience with teams in different sectors and countries. I prefer focusing on results and teamwork rather than being in the foreground.`
       },
       {
         title: `The Ability to Be a Multidisciplinary "Bridge"`,
-        body: `The biggest problem for companies is that different departments (developers, creatives and CEOs) do not understand each other. What makes Batuhan stand out in work environments is that he speaks the language of all three worlds very well.`,
-        backstage: `While managing the B2B e-commerce transformations of companies such as Germany-based Mediawirt, he personally built the technical integrations (HubSpot, Mautic, Zapier) connecting systems. He can discuss technical SEO architecture like a developer, critique visual aesthetics like an art director, and ultimately report the financial return like a CEO.`
+        body: `I can build a common language with teams from different disciplines and bring the technical, creative and management sides together in the same project.`,
+        backstage: `When working with software, design and business development teams, I evaluate technical requirements, visual goals and commercial expectations together.`
       },
       {
         title: `Speed of Geographic and Cultural Adaptation`,
-        body: `The journalism education he received at Manas University in Kyrgyzstan gave him not just a diploma but the sociological codes of Eurasian and Russian-speaking markets.`,
-        backstage: `During his studies, he implemented the first corporate digital media strategy and multimedia productions at the T.R. Bishkek Embassy TTEÖMER, developing his diplomatic communication muscles at a young age. This multicultural background (Central Asia, Europe, Middle East) now allows him to instantly decode local tourist profiles and business practices in different countries.`
+        body: `My experience working across different cultures and markets helps me understand local dynamics more quickly.`,
+        backstage: `Experience in Kyrgyzstan, Germany, Sweden, the UAE and Turkey gives me a practical perspective on communication and adaptation when working with different teams.`
       }
     ]
   },
@@ -466,31 +466,52 @@ export const aboutWhy = {
     items: [
       {
         title: `Die Integration eines "Journalistenreflexes" in das Marketing`,
-        body: `Während viele Digitalmarketer nur auf Kennzahlen und Budgets achten, ist seine größte Stärke seine Erfahrung im Agenturjournalismus und in der Fotojournalistik (IFJ-akkreditiert).`,
-        backstage: `In seiner früheren Karriere leitete er Live-Übertragungen und Drohnenoperationen in hochbelasteten Bereichen wie internationalen Protokollen, Kundgebungen und Katastrophengebieten. Das gab ihm die Fähigkeit, in globalen PR-Krisen, die bei Giganten wie CONTI oder DNA Hotels plötzlich ausbrechen können, ohne Panik in Sekunden ein "Krisenmanöver" durchzuführen.`
+        body: `Mein Hintergrund im Journalismus und in der Berichterstattung vor Ort bringt eine andere Perspektive in Content- und Kommunikationsprozesse im Digitalmarketing.`,
+        backstage: `Erfahrung mit internationalen Protokollen, Veranstaltungen und Feldarbeit gab mir eine praktische Grundlage, um schnell Entscheidungen zu treffen und Kommunikation in Krisenmomenten zu steuern.`
       },
       {
         title: `KI als "Teammitglied", nicht als "Werkzeug"`,
-        body: `In der Welt der generativen KI nutzen alle fertige Vorlagen oder einfache Prompts; sein Unterschied ist, dass er KI wie einen Menschen trainieren kann.`,
-        backstage: `Im Gravity-Projekt bei PMA Partner und anderen AI-native SaaS-Plattformen entwickelte er mehrschichtige, individuelle Prompt-Architekturen, damit KI "kulturelle Nuancen und die Sprache des Luxussegments" versteht. Er lässt KI nicht nur Texte schreiben; er programmiert die Hintergrundalgorithmen, mit denen sie Zielgruppen analysiert und Konsumentenverhalten modelliert. Deshalb wird er in der Tech-Welt gewissermaßen als "AI Whisperer" bezeichnet.`
+        body: `Ich setze KI-Tools gezielt in Content-, Analyse- und Marketing-Workflows ein.`,
+        backstage: `Ich integriere GenAI-Tools in Marketingprozesse, um Workflows zu gestalten, die repetitive Arbeit reduzieren und Teams effizienter arbeiten lassen.`
       },
       {
         title: `Die bewusste Entscheidung für das Hintergrunddasein`,
-        body: `Obwohl er das digitale Kommandozentrum millionenschwerer globaler Tourismus- und Technologieprojekte in München, Dubai, Stockholm und Lissabon leitet, hält er seine persönliche Marke extrem minimalistisch.`,
-        backstage: `Obwohl er in seinem Portfolio mehr als 25 große globale Marken und Millionen von Anzeigeninteraktionen verwaltet, möchte er nicht, dass sein eigener Name auf der Bühne gerufen wird. Er ist ein typischer "Schattenstratege", der es vorzieht, dass die Wachstumskurven (ROI) der von ihm betreuten Marken sprechen, und der das volle Vertrauen der internationalen Geschäftswelt gewonnen hat.`
+        body: `Ich bin in Digitalmarketing und Kommunikation für internationale Tourismus- und Technologieprojekte tätig.`,
+        backstage: `Ich habe projektbezogene Erfahrung in der Zusammenarbeit mit Teams in verschiedenen Branchen und Ländern. Ich konzentriere mich lieber auf Ergebnisse und Teamarbeit, als im Vordergrund zu stehen.`
       },
       {
         title: `Die Fähigkeit, eine multidisziplinäre "Brücke" zu sein`,
-        body: `Das größte Problem von Unternehmen ist, dass verschiedene Abteilungen (Entwickler, Kreative und CEOs) einander nicht verstehen. Was Batuhan im Arbeitsumfeld auszeichnet, ist, dass er die Sprache aller drei Welten sehr gut spricht.`,
-        backstage: `Während er die B2B-E-Commerce-Transformationen von Unternehmen wie dem deutschen Mediawirt leitete, baute er die technischen Integrationen (HubSpot, Mautic, Zapier), die Systeme verbinden, selbst auf. Er kann technische SEO-Architektur wie ein Entwickler diskutieren, visuelle Ästhetik wie ein Art Director bewerten und am Ende den finanziellen Ertrag wie ein CEO berichten.`
+        body: `Ich kann mit Teams aus verschiedenen Disziplinen eine gemeinsame Sprache finden und die technische, kreative und managementbezogene Seite im selben Projekt zusammenbringen.`,
+        backstage: `Bei der Zusammenarbeit mit Software-, Design- und Business-Development-Teams bewerte ich technische Anforderungen, visuelle Ziele und kommerzielle Erwartungen gemeinsam.`
       },
       {
         title: `Geschwindigkeit der geografischen und kulturellen Anpassung`,
-        body: `Die journalistische Ausbildung an der Manas Universität in Kirgisistan gab ihm nicht nur ein Diplom, sondern die soziologischen Codes der eurasischen und russischsprachigen Märkte.`,
-        backstage: `Während seines Studiums setzte er bei der T.R. Botschaft Bischkek TTEÖMER die erste Unternehmensstrategie für digitale Medien und Multimedia-Produktionen um und entwickelte so schon früh seine diplomatischen Kommunikationsfähigkeiten. Dieser multikulturelle Hintergrund (Zentralasien, Europa, Naher Osten) ermöglicht es ihm heute, lokale Touristenprofile und Geschäftspraktiken in verschiedenen Ländern sofort zu entschlüsseln.`
+        body: `Meine Erfahrung in verschiedenen Kulturen und Märkten hilft mir, lokale Dynamiken schneller zu verstehen.`,
+        backstage: `Erfahrung in Kirgisistan, Deutschland, Schweden, den VAE und der Türkei gibt mir eine praktische Perspektive auf Kommunikation und Anpassung bei der Zusammenarbeit mit verschiedenen Teams.`
       }
     ]
   }
+}
+
+export const aboutLanguages = {
+  tr: [
+    { name: `Türkçe`, level: `Ana dil` },
+    { name: `Kırgızca`, level: `C1` },
+    { name: `Kazakça`, level: `B2` },
+    { name: `İngilizce`, level: `B1` }
+  ],
+  en: [
+    { name: `Turkish`, level: `Native` },
+    { name: `Kyrgyz`, level: `C1` },
+    { name: `Kazakh`, level: `B2` },
+    { name: `English`, level: `B1` }
+  ],
+  de: [
+    { name: `Türkisch`, level: `Muttersprache` },
+    { name: `Kirgisisch`, level: `C1` },
+    { name: `Kasachisch`, level: `B2` },
+    { name: `Englisch`, level: `B1` }
+  ]
 }
 
 export const pressPlatforms = {

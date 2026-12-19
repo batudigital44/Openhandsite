@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ChevronDown, Award } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
-import { aboutWhy } from '../i18n/content'
+import { aboutWhy, aboutLanguages } from '../i18n/content'
 import aboutImage from '../assets/images/about-hero.webp'
 import figmaImg from '../assets/images/figma.png'
 import photoshopImg from '../assets/images/photoshop.png'
@@ -47,14 +47,7 @@ const About = () => {
     { name: 'Midjourney', image: midjourneyImg },
   ]
 
-  const languages = [
-    { code: 'tr', name: 'Türkçe' },
-    { code: 'en', name: 'English' },
-    { code: 'de', name: 'Deutsch' },
-    { code: 'ru', name: 'Русский' },
-    { code: 'kg', name: 'Кыргызча' },
-    { code: 'kk', name: 'Қазақша' },
-  ]
+  const languages = aboutLanguages[language] || aboutLanguages.tr
 
   return (
     <div className="pt-20">
@@ -215,7 +208,7 @@ const About = () => {
             <div className="flex flex-wrap justify-center gap-3">
               {languages.map((lang, index) => (
                 <span key={index} className="px-4 py-2 bg-dark-700 rounded-full text-sm">
-                  {lang.name}
+                  {lang.name} <span className="text-primary font-medium">{lang.level}</span>
                 </span>
               ))}
             </div>
