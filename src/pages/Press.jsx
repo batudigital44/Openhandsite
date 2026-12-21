@@ -1,14 +1,15 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
-import { ExternalLink, Newspaper, TrendingUp, Globe } from 'lucide-react'
+import { ExternalLink, Newspaper, TrendingUp, Globe, Youtube, Linkedin } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
-import { pressCategoryLabels, pressPlatforms } from '../i18n/content'
+import { pressCategoryLabels, pressPlatforms, pressChannels } from '../i18n/content'
 import pressBanner from '../assets/images/portfolio-banner.webp'
 
 const Press = () => {
   const { t, language } = useLanguage()
   const categoryLabels = pressCategoryLabels[language] || pressCategoryLabels.tr
   const platforms = pressPlatforms[language] || pressPlatforms.tr
+  const channels = pressChannels[language] || pressChannels.tr
   const [activeCategory, setActiveCategory] = useState('all')
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, amount: 0.1 })
@@ -433,6 +434,65 @@ const Press = () => {
               <div>
                 <h4 className="font-bold mb-1">Basın Antalya</h4>
                 <p className="text-gray-400 text-sm">{platforms.basin}</p>
+              </div>
+            </motion.a>
+          </div>
+        </div>
+      </section>
+
+      {/* Digital Channels */}
+      <section className="section-padding bg-dark-900">
+        <div className="max-w-7xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-12"
+          >
+            <h2 className="text-sm font-semibold text-primary mb-2 uppercase tracking-wider">{channels.label}</h2>
+            <h3 className="text-3xl md:text-4xl font-display font-bold">{channels.title}</h3>
+          </motion.div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <motion.a
+              href="https://www.youtube.com/@ba2travel"
+              target="_blank"
+              rel="noopener noreferrer"
+              initial={{ opacity: 0, x: -30 }}
+              animate={isInView ? { opacity: 1, x: 0 } : {}}
+              transition={{ duration: 0.5 }}
+              className="glass-card p-8 hover:border-red-500/50 transition-all group flex flex-col sm:flex-row items-start sm:items-center gap-5"
+            >
+              <div className="w-16 h-16 bg-red-500/15 rounded-2xl flex items-center justify-center flex-shrink-0">
+                <Youtube className="w-8 h-8 text-red-500" />
+              </div>
+              <div className="flex-1">
+                <h4 className="text-xl font-bold mb-1 group-hover:text-red-400 transition-colors">{channels.youtubeTitle}</h4>
+                <p className="text-gray-400 text-sm mb-3">{channels.youtubeDesc}</p>
+                <span className="inline-flex items-center gap-1 text-red-400 text-sm font-semibold">
+                  {channels.youtubeCta} <ExternalLink size={14} />
+                </span>
+              </div>
+            </motion.a>
+
+            <motion.a
+              href="https://www.linkedin.com/in/batuhan-ate%C5%9F/"
+              target="_blank"
+              rel="noopener noreferrer"
+              initial={{ opacity: 0, x: 30 }}
+              animate={isInView ? { opacity: 1, x: 0 } : {}}
+              transition={{ duration: 0.5 }}
+              className="glass-card p-8 hover:border-blue-500/50 transition-all group flex flex-col sm:flex-row items-start sm:items-center gap-5"
+            >
+              <div className="w-16 h-16 bg-blue-500/15 rounded-2xl flex items-center justify-center flex-shrink-0">
+                <Linkedin className="w-8 h-8 text-blue-500" />
+              </div>
+              <div className="flex-1">
+                <h4 className="text-xl font-bold mb-1 group-hover:text-blue-400 transition-colors">{channels.linkedinTitle}</h4>
+                <p className="text-gray-400 text-sm mb-3">{channels.linkedinDesc}</p>
+                <span className="inline-flex items-center gap-1 text-blue-400 text-sm font-semibold">
+                  {channels.linkedinCta} <ExternalLink size={14} />
+                </span>
               </div>
             </motion.a>
           </div>

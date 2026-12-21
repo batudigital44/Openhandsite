@@ -531,3 +531,36 @@ export const pressPlatforms = {
     basin: `Lokale Medien und Nachrichten`
   }
 }
+
+export const pressChannels = {
+  tr: {
+    label: `Dijital Kanallar`,
+    title: `Beni Takip Edin`,
+    youtubeTitle: `BA2 Travel`,
+    youtubeDesc: `Seyahat, turizm ve dijital deneyimler`,
+    youtubeCta: `YouTube'da İzle`,
+    linkedinTitle: `Batuhan Ateş`,
+    linkedinDesc: `Profesyonel paylaşımlar ve sektör analizleri`,
+    linkedinCta: `LinkedIn'de Takip Et`
+  },
+  en: {
+    label: `Digital Channels`,
+    title: `Follow Me`,
+    youtubeTitle: `BA2 Travel`,
+    youtubeDesc: `Travel, tourism and digital experiences`,
+    youtubeCta: `Watch on YouTube`,
+    linkedinTitle: `Batuhan Ateş`,
+    linkedinDesc: `Professional posts and industry insights`,
+    linkedinCta: `Follow on LinkedIn`
+  },
+  de: {
+    label: `Digitale Kanäle`,
+    title: `Folgen Sie mir`,
+    youtubeTitle: `BA2 Travel`,
+    youtubeDesc: `Reisen, Tourismus und digitale Erlebnisse`,
+    youtubeCta: `Auf YouTube ansehen`,
+    linkedinTitle: `Batuhan Ateş`,
+    linkedinDesc: `Professionelle Beiträge und Brancheneinblicke`,
+    linkedinCta: `Auf LinkedIn folgen`
+  }
+}

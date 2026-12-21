@@ -25,6 +25,7 @@ Site: https://www.batuhanates.com — GitHub: batudigital44/Openhandsite — Hos
 - Kullanıcı isteği: framework/tasarım değişmeyecek; mevcut bileşenler ve stil sınıfları kullanılacak.
 - **Portfolyo filtresi:** Proje kartındaki rozet, filtrenin kategori etiketini (`labelOf(item.type)`) gösterir — serbest bir `tag` değil. Yeni proje eklerken `type` alanını `FILTERS.<lang>.options` anahtarlarından biriyle (`all`/`tourism`/`realestate`/`tech`/`pr`/`digital`/`ecommerce`) verin; rozet ile filtre böylece birebir tutarlı kalır.
 - **Medya & Basın:** `Press.jsx` içindeki haberler `category` alanına göre filtre çipleriyle süzülür. `category` değeri Türkçe kanonik etikettir; `categoryKeys` bunu `pressCategoryLabels` anahtarına çevirir. Yeni kategori eklerken `categoryKeys` ve üç dildeki `pressCategoryLabels` kayıtlarını birlikte güncelleyin.
+- **Medya & Basın kanalları:** Basın bültenlerinin altındaki YouTube ve LinkedIn köşeleri `src/i18n/content.js` içindeki `pressChannels` ile TR/EN/DE çevrilir; bağlantılar `Press.jsx` içindeki `Digital Channels` bölümünde tanımlıdır.
 - **Çok kelimeli başlıklarda `split(' ')` tuzağı:** `Press.jsx` başlığı `t('press.title').split(' ')[1]` ile kesildiğinde "Medya & Basın" → "Basın" kelimesi düşüyordu. İki+ kelimeli başlıklarda `slice(1).join(' ')` kullanın.
 
 ## Deploy / git
