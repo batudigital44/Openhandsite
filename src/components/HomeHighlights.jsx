@@ -31,8 +31,7 @@ const HomeHighlights = () => {
           className="text-center mb-12"
         >
           <h2 className="text-sm font-semibold text-primary mb-2 uppercase tracking-wider">{h.label}</h2>
-          <h3 className="text-3xl md:text-4xl font-display font-bold mb-4">{h.title}</h3>
-          <p className="text-gray-400 max-w-2xl mx-auto">{h.subtitle}</p>
+          <h3 className="text-3xl md:text-4xl font-display font-bold">{h.title}</h3>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

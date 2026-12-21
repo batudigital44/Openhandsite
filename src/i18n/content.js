@@ -588,9 +588,9 @@ const featuredNews = [
 
 export const homeHighlights = {
   tr: {
-    label: `Öne Çıkanlar`,
-    title: `Her Bölümden Kısa Kesitler`,
-    subtitle: `Hakkımda, portfolyo, eğitimler, medya ve iletişimden kısa özetler.`,
+    label: `Daha Fazlası`,
+    title: `Keşfetmeye Devam Edin`,
+    subtitle: ``,
     aboutLabel: `Hakkımda`,
     aboutCta: `Hakkımda Sayfası`,
     pressLabel: `Medya & Basın`,
@@ -606,9 +606,9 @@ export const homeHighlights = {
     news: featuredNews
   },
   en: {
-    label: `Highlights`,
-    title: `Short Highlights from Every Section`,
-    subtitle: `Quick excerpts from about, portfolio, trainings, media and contact.`,
+    label: `More`,
+    title: `Keep Exploring`,
+    subtitle: ``,
     aboutLabel: `About`,
     aboutCta: `About Page`,
     pressLabel: `Media & Press`,
@@ -624,9 +624,9 @@ export const homeHighlights = {
     news: featuredNews
   },
   de: {
-    label: `Highlights`,
-    title: `Kurze Einblicke aus allen Bereichen`,
-    subtitle: `Kurze Auszüge aus Über mich, Portfolio, Schulungen, Medien und Kontakt.`,
+    label: `Mehr`,
+    title: `Weiter entdecken`,
+    subtitle: ``,
     aboutLabel: `Über mich`,
     aboutCta: `Über-mich-Seite`,
     pressLabel: `Medien & Presse`,
