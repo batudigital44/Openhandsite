@@ -1,9 +1,10 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef, useState } from 'react'
-import { ExternalLink, Newspaper, TrendingUp, Globe, Youtube, Linkedin } from 'lucide-react'
+import { ExternalLink, Newspaper, TrendingUp, Globe, Youtube, Linkedin, Play } from 'lucide-react'
 import { useLanguage } from '../context/LanguageContext'
 import { pressCategoryLabels, pressPlatforms, pressChannels } from '../i18n/content'
 import pressBanner from '../assets/images/portfolio-banner.webp'
+import youtubePreview from '../assets/images/youtube-preview.webp'
 
 const Press = () => {
   const { t, language } = useLanguage()
@@ -453,7 +454,7 @@ const Press = () => {
             <h3 className="text-3xl md:text-4xl font-display font-bold">{channels.title}</h3>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid lg:grid-cols-3 gap-6">
             <motion.a
               href="https://www.youtube.com/@ba2travel"
               target="_blank"
@@ -461,17 +462,35 @@ const Press = () => {
               initial={{ opacity: 0, x: -30 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.5 }}
-              className="glass-card p-8 hover:border-red-500/50 transition-all group flex flex-col sm:flex-row items-start sm:items-center gap-5"
+              className="lg:col-span-2 glass-card overflow-hidden hover:border-red-500/50 transition-all group flex flex-col"
             >
-              <div className="w-16 h-16 bg-red-500/15 rounded-2xl flex items-center justify-center flex-shrink-0">
-                <Youtube className="w-8 h-8 text-red-500" />
+              <div className="relative aspect-video overflow-hidden">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src={youtubePreview}
+                  alt={channels.youtubePreviewAlt}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-dark-900/85 via-dark-900/20 to-transparent" />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <span className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-red-600 text-white flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform">
+                    <Play className="w-7 h-7 md:w-9 md:h-9 fill-current ml-1" />
+                  </span>
+                </div>
+                <span className="absolute bottom-3 left-4 px-2.5 py-1 bg-black/60 backdrop-blur-sm text-white text-xs font-semibold rounded-md">YouTube</span>
               </div>
-              <div className="flex-1">
-                <h4 className="text-xl font-bold mb-1 group-hover:text-red-400 transition-colors">{channels.youtubeTitle}</h4>
-                <p className="text-gray-400 text-sm mb-3">{channels.youtubeDesc}</p>
-                <span className="inline-flex items-center gap-1 text-red-400 text-sm font-semibold">
-                  {channels.youtubeCta} <ExternalLink size={14} />
-                </span>
+              <div className="p-6 flex items-start gap-4">
+                <div className="w-12 h-12 bg-red-500/15 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <Youtube className="w-6 h-6 text-red-500" />
+                </div>
+                <div className="flex-1">
+                  <h4 className="text-xl font-bold mb-1 group-hover:text-red-400 transition-colors">{channels.youtubeTitle}</h4>
+                  <p className="text-gray-400 text-sm mb-3">{channels.youtubeDesc}</p>
+                  <span className="inline-flex items-center gap-1 text-red-400 text-sm font-semibold">
+                    {channels.youtubeCta} <ExternalLink size={14} />
+                  </span>
+                </div>
               </div>
             </motion.a>
 
@@ -482,18 +501,18 @@ const Press = () => {
               initial={{ opacity: 0, x: 30 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.5 }}
-              className="glass-card p-8 hover:border-blue-500/50 transition-all group flex flex-col sm:flex-row items-start sm:items-center gap-5"
+              className="glass-card p-8 hover:border-blue-500/50 transition-all group flex flex-col justify-between"
             >
-              <div className="w-16 h-16 bg-blue-500/15 rounded-2xl flex items-center justify-center flex-shrink-0">
-                <Linkedin className="w-8 h-8 text-blue-500" />
+              <div>
+                <div className="w-16 h-16 bg-blue-500/15 rounded-2xl flex items-center justify-center mb-6">
+                  <Linkedin className="w-8 h-8 text-blue-500" />
+                </div>
+                <h4 className="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">{channels.linkedinTitle}</h4>
+                <p className="text-gray-400 text-sm mb-6">{channels.linkedinDesc}</p>
               </div>
-              <div className="flex-1">
-                <h4 className="text-xl font-bold mb-1 group-hover:text-blue-400 transition-colors">{channels.linkedinTitle}</h4>
-                <p className="text-gray-400 text-sm mb-3">{channels.linkedinDesc}</p>
-                <span className="inline-flex items-center gap-1 text-blue-400 text-sm font-semibold">
-                  {channels.linkedinCta} <ExternalLink size={14} />
-                </span>
-              </div>
+              <span className="inline-flex items-center gap-1 text-blue-400 text-sm font-semibold">
+                {channels.linkedinCta} <ExternalLink size={14} />
+              </span>
             </motion.a>
           </div>
         </div>

@@ -539,6 +539,7 @@ export const pressChannels = {
     youtubeTitle: `BA2 Travel`,
     youtubeDesc: `Seyahat, turizm ve dijital deneyimler`,
     youtubeCta: `YouTube'da İzle`,
+    youtubePreviewAlt: `BA2 Travel YouTube kanalından Amsterdam ve Belçika gezi vlogu önizlemesi`,
     linkedinTitle: `Batuhan Ateş`,
     linkedinDesc: `Profesyonel paylaşımlar ve sektör analizleri`,
     linkedinCta: `LinkedIn'de Takip Et`
@@ -549,6 +550,7 @@ export const pressChannels = {
     youtubeTitle: `BA2 Travel`,
     youtubeDesc: `Travel, tourism and digital experiences`,
     youtubeCta: `Watch on YouTube`,
+    youtubePreviewAlt: `Preview of the Amsterdam and Belgium travel vlog from the BA2 Travel YouTube channel`,
     linkedinTitle: `Batuhan Ateş`,
     linkedinDesc: `Professional posts and industry insights`,
     linkedinCta: `Follow on LinkedIn`
@@ -559,8 +561,84 @@ export const pressChannels = {
     youtubeTitle: `BA2 Travel`,
     youtubeDesc: `Reisen, Tourismus und digitale Erlebnisse`,
     youtubeCta: `Auf YouTube ansehen`,
+    youtubePreviewAlt: `Vorschau des Amsterdam- und Belgien-Reisevlogs vom YouTube-Kanal BA2 Travel`,
     linkedinTitle: `Batuhan Ateş`,
     linkedinDesc: `Professionelle Beiträge und Brancheneinblicke`,
     linkedinCta: `Auf LinkedIn folgen`
+  }
+}
+
+const featuredNews = [
+  {
+    title: `Kimin Haklı Olduğu mu Önemli, Gezegenin Kurtulması mı?`,
+    source: `Basın Antalya`,
+    url: `https://www.basinantalya.com/kimin-hakli-oldugu-mu-onemli-gezegenin-kurtulmasi-mi`
+  },
+  {
+    title: `COP31 Liderler Zirvesi Antalya'da: Hedefler, Çağrılar ve Eleştiriler`,
+    source: `Basın Antalya`,
+    url: `https://www.basinantalya.com/cop31-liderler-zirvesi-antalyada-hedefler-cagrilar-ve-elestiriler`
+  },
+  {
+    title: `Antalya'nın Yeşil Laboratuvarı COP31'de Örnek Oldu`,
+    source: `Basın Antalya`,
+    url: `https://www.basinantalya.com/antalyanin-yesil-laboratuvari-cop31de-ornek-oldu`
+  }
+]
+
+export const homeHighlights = {
+  tr: {
+    label: `Öne Çıkanlar`,
+    title: `Her Bölümden Kısa Kesitler`,
+    subtitle: `Hakkımda, portfolyo, eğitimler, medya ve iletişimden kısa özetler.`,
+    aboutLabel: `Hakkımda`,
+    aboutCta: `Hakkımda Sayfası`,
+    pressLabel: `Medya & Basın`,
+    pressCta: `Tüm Haberler`,
+    portfolioLabel: `Portfolyo`,
+    portfolioCta: `Tüm Projeler`,
+    educationLabel: `Eğitimler`,
+    educationCta: `Tüm Eğitimler`,
+    contactLabel: `İletişim`,
+    contactTitle: `Birlikte çalışalım`,
+    contactDesc: `Projenizden kısaca bahsedin; size uygun sonraki adımı birlikte değerlendirelim.`,
+    contactCta: `İletişime Geç`,
+    news: featuredNews
+  },
+  en: {
+    label: `Highlights`,
+    title: `Short Highlights from Every Section`,
+    subtitle: `Quick excerpts from about, portfolio, trainings, media and contact.`,
+    aboutLabel: `About`,
+    aboutCta: `About Page`,
+    pressLabel: `Media & Press`,
+    pressCta: `All News`,
+    portfolioLabel: `Portfolio`,
+    portfolioCta: `All Projects`,
+    educationLabel: `Trainings`,
+    educationCta: `All Trainings`,
+    contactLabel: `Contact`,
+    contactTitle: `Let's Work Together`,
+    contactDesc: `Tell me briefly about your project, and we can evaluate the next step together.`,
+    contactCta: `Get in Touch`,
+    news: featuredNews
+  },
+  de: {
+    label: `Highlights`,
+    title: `Kurze Einblicke aus allen Bereichen`,
+    subtitle: `Kurze Auszüge aus Über mich, Portfolio, Schulungen, Medien und Kontakt.`,
+    aboutLabel: `Über mich`,
+    aboutCta: `Über-mich-Seite`,
+    pressLabel: `Medien & Presse`,
+    pressCta: `Alle News`,
+    portfolioLabel: `Portfolio`,
+    portfolioCta: `Alle Projekte`,
+    educationLabel: `Schulungen`,
+    educationCta: `Alle Schulungen`,
+    contactLabel: `Kontakt`,
+    contactTitle: `Lassen Sie uns zusammenarbeiten`,
+    contactDesc: `Erzählen Sie mir kurz von Ihrem Projekt; gemeinsam können wir den nächsten passenden Schritt bewerten.`,
+    contactCta: `Kontakt aufnehmen`,
+    news: featuredNews
   }
 }
