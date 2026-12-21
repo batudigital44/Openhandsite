@@ -449,6 +449,18 @@ const Portfolio = () => {
       category: 'Otel & Turizm',
       link: 'https://www.instagram.com/pranaresortdogan/'
     },
+    {
+      name: 'Blue Dreams Resort',
+      icon: '🏖️',
+      category: 'Otel & Turizm',
+      link: 'https://www.instagram.com/bluedreamsresort/'
+    },
+    {
+      name: 'Belconti Resort',
+      icon: '🏨',
+      category: 'Otel & Turizm',
+      link: 'https://www.instagram.com/belcontiresort/'
+    },
     { 
       name: 'Antalya Belek Üniversitesi', 
       icon: '🎓',
@@ -472,6 +484,18 @@ const Portfolio = () => {
       icon: '🧳',
       category: 'Turizm & Seyahat',
       link: 'https://www.instagram.com/ciratur/'
+    },
+    {
+      name: 'Istanbul Airlines',
+      icon: '✈️',
+      category: 'Havacılık & Turizm',
+      link: 'https://www.instagram.com/istairlines/'
+    },
+    {
+      name: 'UAE Grand Tour',
+      icon: '🧳',
+      category: 'Seyahat & Turizm',
+      link: 'https://www.instagram.com/uaegrandtour/'
     },
     { 
       name: 'Mediawirt Enerji Danışmanlık', 
