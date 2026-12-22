@@ -108,19 +108,35 @@ export const pageMeta = {
         'Kontaktieren Sie mich für Projekte in Digitalmarketing, Marketing-Automatisierung, KI und Kommunikation: digital@batuhanates.com',
     },
   },
+  // Geçici: yalnızca Türkçe yayınlanan etkinlik sayfası.
+  event: {
+    tr: {
+      title: "Antalya'nın Dijital Liderleri Buluşuyor – Batuhan Ateş",
+      description:
+        "Antalya'da dijital işlere yön veren yönetici ve kıdemli uzmanları buluşturan etkinlik: 4 Ocak, Antalya. Katılım ücretsiz.",
+    },
+  },
 }
 
 export const getPageMeta = (pathname) => {
-  const { lang, pageKey } = parsePath(pathname)
-  const key = pageKey || 'home'
+  const clean = pathname.replace(/\/+$/, '') || '/'
+  const { lang, pageKey } = parsePath(clean)
+  const key = clean === '/etkinlik' ? 'event' : pageKey || 'home'
   const group = pageMeta[key]
   const meta = group[lang] || group[DEFAULT_LANG]
-  const path = localizedPath(key, lang)
+  const path = key === 'event' ? '/etkinlik' : localizedPath(key, lang)
   return { ...meta, lang, pageKey: key, path, url: `${SITE_URL}${path === '/' ? '/' : path}` }
 }
 
 // Aktif sayfanın dil alternatifleri (hreflang) ve x-default.
-export const getHreflang = (pageKey) => [
-  ...SUPPORTED_LANGS.map((lang) => ({ hreflang: lang, href: `${SITE_URL}${localizedPath(pageKey, lang)}` })),
-  { hreflang: 'x-default', href: `${SITE_URL}${localizedPath(pageKey, DEFAULT_LANG)}` },
-]
+// Etkinlik sayfası yalnızca Türkçe olduğu için alternatifi yok.
+export const getHreflang = (pageKey) =>
+  pageKey === 'event'
+    ? []
+    : [
+        ...SUPPORTED_LANGS.map((lang) => ({
+          hreflang: lang,
+          href: `${SITE_URL}${localizedPath(pageKey, lang)}`,
+        })),
+        { hreflang: 'x-default', href: `${SITE_URL}${localizedPath(pageKey, DEFAULT_LANG)}` },
+      ]

@@ -12,6 +12,8 @@ const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const location = useLocation()
   const { t, language } = useLanguage()
+  // Etkinlik sayfası beyaz zeminli olduğu için şeffaf menü okunmuyor.
+  const isEventPage = location.pathname.startsWith('/etkinlik')
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,21 +29,28 @@ const Navbar = () => {
   }, [location])
 
   // Recalculate navLinks when language changes
-  const navLinks = useMemo(() => [
-    { name: t('nav.home'), path: localizedPath('home', language) },
-    { name: t('nav.about'), path: localizedPath('about', language) },
-    { name: t('nav.portfolio'), path: localizedPath('portfolio', language) },
-    { name: t('nav.education'), path: localizedPath('education', language) },
-    { name: t('nav.mediaPress'), path: localizedPath('press', language) },
-    { name: t('nav.contact'), path: localizedPath('contact', language) },
-  ], [t, language])
+  const navLinks = useMemo(() => {
+    const links = [
+      { name: t('nav.home'), path: localizedPath('home', language) },
+      { name: t('nav.about'), path: localizedPath('about', language) },
+      { name: t('nav.portfolio'), path: localizedPath('portfolio', language) },
+      { name: t('nav.education'), path: localizedPath('education', language) },
+      { name: t('nav.mediaPress'), path: localizedPath('press', language) },
+      { name: t('nav.contact'), path: localizedPath('contact', language) },
+    ]
+    // Geçici: yalnızca Türkçe menüde görünen etkinlik sayfası.
+    if (language === 'tr') {
+      links.splice(5, 0, { name: 'Etkinlik', path: '/etkinlik' })
+    }
+    return links
+  }, [t, language])
 
   return (
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-dark-900/90 backdrop-blur-xl border-b border-dark-700' : 'bg-transparent'
+        isScrolled || isEventPage ? 'bg-dark-900/90 backdrop-blur-xl border-b border-dark-700' : 'bg-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

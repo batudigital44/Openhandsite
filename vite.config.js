@@ -27,9 +27,13 @@ const executablePath = CHROMIUM_CANDIDATES.find((candidate) => fs.existsSync(can
 
 const SITE_URL = 'https://www.batuhanates.com'
 // Tüm dil/sayfa kombinasyonları prerender edilir (TR/EN/DE ayrı URL'ler).
-const ROUTES = SUPPORTED_LANGS.flatMap((lang) =>
-  Object.keys(ROUTE_SLUGS).map((key) => `/${ROUTE_SLUGS[key][lang] || ''}`)
-)
+// /etkinlik yalnızca Türkçe olan geçici sayfa.
+const ROUTES = [
+  ...SUPPORTED_LANGS.flatMap((lang) =>
+    Object.keys(ROUTE_SLUGS).map((key) => `/${ROUTE_SLUGS[key][lang] || ''}`)
+  ),
+  '/etkinlik',
+]
 const LAST_MOD = new Date().toISOString().split('T')[0]
 const PRIORITY = { home: '1.0', about: '0.8', portfolio: '0.8', education: '0.8', press: '0.7', contact: '0.7' }
 
