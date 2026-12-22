@@ -10,6 +10,7 @@ import Portfolio from './pages/Portfolio'
 import Education from './pages/Education'
 import Contact from './pages/Contact'
 import Press from './pages/Press'
+import Etkinlik from './pages/Etkinlik'
 import { allRoutes } from './i18n/routes'
 
 const pages = {
@@ -47,6 +48,7 @@ function App() {
                   const Page = pages[pageKey]
                   return <Route key={path} path={path} element={<Page />} />
                 })}
+                <Route path="/etkinlik" element={<Etkinlik />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>
